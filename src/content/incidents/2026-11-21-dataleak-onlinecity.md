@@ -12,6 +12,8 @@ OnlineCity.io, an SMS provider, experienced a security breach affecting multiple
 
 Det Danske Spejderkorps said 53 of its local groups were affected and that phone numbers and information in messages may have been accessed; it said its membership system itself was not accessed. OnlineCity.io confirmed to TV 2 that unauthorized parties accessed and extracted data, including information related to SMS traffic. The full extent was not yet established.
 
+On 27 November, TV 2 reported that Semler Gruppen said around 90,000 phone numbers and associated first names had been compromised. The total scope remains unknown. The specific exposed fields reported for Gymnasiefællesskabet's schools are not confirmed for Semler or other customers.
+
 ## Timeline
 
 - 2026-10-22 to 2026-11-22: Unauthorized access to server logs, according to Gymnasiefællesskabet.
@@ -19,6 +21,7 @@ Det Danske Spejderkorps said 53 of its local groups were affected and that phone
 - 2026-11-22: The provider ended the unauthorized access, according to Gymnasiefællesskabet.
 - 2026-11-26: Gymnasiefællesskabet published its notice and received an update about additional exposed data.
 - 2026-11-27: The Danish Agency for Societal Safety and Preparedness published a notice about the breach.
+- 2026-11-27: Semler Gruppen told TV 2 that around 90,000 phone numbers and associated first names were compromised.
 
 ## References
 

@@ -8,7 +8,9 @@ type: dataleak
 
 ## Description
 
-In September 2026, unauthorized parties abused a Danish private company's legitimate access to CPR lookups. The Datatilsynet described a large number of automated lookups used to identify valid CPR numbers. The Ministry of Higher Education and Science estimated that approximately 8.8 million registered people were affected, including people who had emigrated or died. According to the ministry, people with name and address protection were not affected. The company's identity and the actors responsible have not been disclosed. The date above is when the CPR administration became aware of the irregular activity, not the confirmed start of access.
+The Ministry of Higher Education and Science said unauthorized parties misused a Danish private company's legitimate access to CPR lookups and accessed names, addresses and CPR numbers for approximately 8.8 million registered people, including people who had emigrated or died. The ministry's review found that names and addresses of people registered with name and address protection were not accessed; it did not say whether their CPR numbers were accessed.
+
+The Datatilsynet said the incident report described a large number of automated lookups intended to identify valid CPR numbers, and that its review was ongoing. The company's identity and the actors responsible have not been disclosed. The date above is when the CPR administration became aware of the irregular activity, not the confirmed start of access.
 
 ## Timeline
 
