@@ -12,4 +12,4 @@ Daka Denmark was hit by a cyberattack.
 
 ## References
 
-- [Secanim.dk](https://www.secanim.dk/da/nyheder/detail/?tx_ttnews%5Btt_news%5D=1953&cHash=fceb8c09fe989ed6a6f967d840ac77d1)
+- [Secanim.dk — Historical report (URL now redirects to Daka's homepage; article unavailable)](https://www.secanim.dk/da/nyheder/detail/?tx_ttnews%5Btt_news%5D=1953&cHash=fceb8c09fe989ed6a6f967d840ac77d1)
