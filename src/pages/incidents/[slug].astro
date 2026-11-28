@@ -102,19 +102,19 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-6">
         {entry.data.company && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Company</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Company</p>
             <p class="font-mono text-sm text-text-primary break-words">{entry.data.company}</p>
           </div>
         )}
         {entry.data.sector && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Sector</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Sector</p>
             <p class="font-mono text-sm text-text-primary break-words">{entry.data.sector}</p>
           </div>
         )}
         {entry.data.actor && entry.data.actor.toLowerCase() !== 'unknown' && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Actor</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Actor</p>
             <p class="font-mono text-sm text-text-primary break-words">{entry.data.actor}</p>
           </div>
         )}

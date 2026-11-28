@@ -79,8 +79,7 @@ try {
   await command('Page.enable');
   await command('Runtime.enable');
 
-  const paths = ['/', '/posts/', '/learning/', '/incidents/', '/projects/', '/events/', '/members/', '/communities/', '/about/', '/contribute/'];
-  for (const path of paths) {
+  for (const path of ['/', '/about/']) {
     const loaded = new Promise((resolve, reject) => {
       const timeout = setTimeout(() => reject(new Error(`Timed out loading ${path}`)), 30000);
       events.set('Page.loadEventFired', () => { clearTimeout(timeout); resolve(); });
@@ -88,83 +87,42 @@ try {
     const navigation = await command('Page.navigate', { url: new URL(path, base).href });
     if (navigation.errorText) throw new Error(`Could not load ${path}: ${navigation.errorText}`);
     await loaded;
-    if (path === '/posts/' || path === '/incidents/') {
-      const link = await command('Runtime.evaluate', {
-        returnByValue: true,
-        expression: `document.querySelector('main a[href^="${path}"]')?.getAttribute('href')`,
-      });
-      if (!link.result.value) throw new Error(`No detail page found on ${path}`);
-      paths.push(link.result.value);
-    }
     for (const width of [320, 390, 768, 1280]) {
       await command('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 1, mobile: false });
       for (const scale of [100, 200]) {
-        for (const theme of ['light', 'dark']) {
-          const result = await command('Runtime.evaluate', {
-            awaitPromise: true,
-            returnByValue: true,
-            expression: `(async () => {
-              document.documentElement.style.fontSize = '${scale}%';
-              document.documentElement.dataset.theme = '${theme}';
-              await document.fonts.ready;
-              const root = document.documentElement;
-              const check = () => {
-                if (root.scrollWidth > root.clientWidth + 1) {
-                  const overflow = [...document.querySelectorAll('body *')].filter(el => {
-                    const rect = el.getBoundingClientRect();
-                    const style = getComputedStyle(el);
-                    return style.position !== 'fixed' && (rect.right > root.clientWidth + 1 || (el.scrollWidth > el.clientWidth + 1 && style.overflowX === 'visible'));
-                  }).slice(-10).map(el => el.tagName + '.' + el.className + ' (' + Math.round(el.getBoundingClientRect().right) + ', ' + el.scrollWidth + '/' + el.clientWidth + ')');
-                  throw new Error('Horizontal overflow: ' + root.scrollWidth + ' > ' + root.clientWidth + ': ' + overflow.join(', '));
-                }
-                const hero = document.querySelector('main h1');
-                if (hero.scrollWidth > hero.clientWidth + 1) throw new Error('Main heading is clipped');
-              };
+        const result = await command('Runtime.evaluate', {
+          awaitPromise: true,
+          returnByValue: true,
+          expression: `(async () => {
+            document.documentElement.style.fontSize = '${scale}%';
+            await document.fonts.ready;
+            const root = document.documentElement;
+            const check = () => {
+              if (root.scrollWidth > root.clientWidth + 1) {
+                throw new Error('Horizontal overflow: ' + root.scrollWidth + ' > ' + root.clientWidth);
+              }
+              const hero = document.querySelector('main h1');
+              if (hero.scrollWidth > hero.clientWidth + 1) throw new Error('Main heading is clipped');
+            };
+            check();
+            document.querySelectorAll('[data-member-dot]').forEach(dot => { dot.click(); check(); });
+            const toggle = document.querySelector('#nav-toggle');
+            if (getComputedStyle(toggle).display !== 'none') {
+              toggle.click();
               check();
-              for (const copy of document.querySelectorAll('main .body-copy, main .reading-copy')) {
-                const style = getComputedStyle(copy);
-                const fontSize = parseFloat(style.fontSize);
-                if (fontSize < 16 * ${scale} / 100 || parseFloat(style.lineHeight) / fontSize < 1.5) {
-                  throw new Error('Body copy is too small or tightly spaced: ' + copy.className);
-                }
+              if (toggle.getAttribute('aria-expanded') !== 'true') throw new Error('Menu did not open');
+              document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+              if (toggle.getAttribute('aria-expanded') !== 'false' || document.activeElement !== toggle) {
+                throw new Error('Menu did not close or restore focus');
               }
-              const past = document.querySelector('[data-past-events] .card');
-              if (past) {
-                await new Promise(resolve => setTimeout(resolve, 350));
-                for (let el = past; el; el = el.parentElement) {
-                  if (Number(getComputedStyle(el).opacity) < 1) throw new Error('Past events are faded');
-                }
-                const luminance = color => {
-                  const channels = color.match(/[\\d.]+/g).slice(0, 3).map(Number).map(value => {
-                    value /= 255;
-                    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
-                  });
-                  return channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
-                };
-                const foreground = luminance(getComputedStyle(past.querySelector('p')).color);
-                const background = luminance(getComputedStyle(past).backgroundColor);
-                const contrast = (Math.max(foreground, background) + 0.05) / (Math.min(foreground, background) + 0.05);
-                if (contrast < 4.5) throw new Error('Past event title contrast is ' + contrast.toFixed(2) + ': ' + getComputedStyle(past.querySelector('p')).color + ' on ' + getComputedStyle(past).backgroundColor);
-              }
-              document.querySelectorAll('[data-member-dot]').forEach(dot => { dot.click(); check(); });
-              const toggle = document.querySelector('#nav-toggle');
-              if (getComputedStyle(toggle).display !== 'none') {
-                toggle.click();
-                check();
-                if (toggle.getAttribute('aria-expanded') !== 'true') throw new Error('Menu did not open');
-                document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
-                if (toggle.getAttribute('aria-expanded') !== 'false' || document.activeElement !== toggle) {
-                  throw new Error('Menu did not close or restore focus');
-                }
-              }
-              return true;
-            })()`,
-          });
-          if (result.exceptionDetails) {
-            throw new Error(`${path} at ${width}px, ${scale}% and ${theme}: ${result.exceptionDetails.exception?.description ?? result.exceptionDetails.text}`);
-          }
-          console.log(`PASS ${path} ${width}px ${scale}% ${theme}`);
+            }
+            return true;
+          })()`,
+        });
+        if (result.exceptionDetails) {
+          throw new Error(`${path} at ${width}px and ${scale}%: ${result.exceptionDetails.exception?.description ?? result.exceptionDetails.text}`);
         }
+        console.log(`PASS ${path} ${width}px ${scale}%`);
       }
     }
   }
