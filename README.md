@@ -83,12 +83,6 @@ npm run build
 npm run preview
 ```
 
-With the dev or preview server running, `npm run test:reflow` checks the home
-and about pages at narrow widths and enlarged text using Chrome, Chromium, or
-Edge. Set `BROWSER_PATH` if the browser is not installed in a standard
-location, and `REFLOW_BASE_URL` if the server is not at `http://127.0.0.1:4321`.
-The check requires Node.js 22 or newer.
-
 ---
 
 ## Contributing content

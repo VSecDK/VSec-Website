@@ -40,7 +40,7 @@ const socials = [
 ].filter(Boolean) as { href: string; label: string; icon: string }[];
 ---
 
-<div class:list={['card flex flex-wrap gap-4', featured && 'border-accent/15']}>
+<div class:list={['card flex gap-4', featured && 'border-accent/15']}>
   <!-- Avatar -->
   <div class="flex-shrink-0">
     {avatarUrl ? (
@@ -67,7 +67,7 @@ const socials = [
   </div>
 
   <!-- Info -->
-  <div class="flex-[1_1_8rem] min-w-0">
+  <div class="flex-1 min-w-0">
     <div class="mb-1">
       <div class="flex items-center gap-1.5 flex-wrap">
         <span class="font-mono font-semibold text-sm text-text-primary">{name}</span>
@@ -88,7 +88,7 @@ const socials = [
 
     <!-- Social links -->
     {socials.length > 0 && (
-      <div class="flex flex-wrap items-center gap-3">
+      <div class="flex items-center gap-3">
         {socials.map(s => (
           <a
             href={s.href}

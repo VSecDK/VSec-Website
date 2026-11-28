@@ -16,8 +16,8 @@ const links = [
 const current = Astro.url.pathname;
 ---
 
-<header class="site-header sticky top-0 z-50 border-b border-border bg-bg-base/80 backdrop-blur-md">
-  <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between" aria-label="Main navigation">
+<header class="sticky top-0 z-50 border-b border-border bg-bg-base/80 backdrop-blur-md">
+  <nav class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between" aria-label="Main navigation">
 
     <a href="/" class="font-mono font-semibold text-text-primary tracking-tight flex items-center gap-1.5 group">
       <span class="text-accent group-hover:text-accent-text transition-colors duration-200">[</span>
@@ -26,7 +26,7 @@ const current = Astro.url.pathname;
     </a>
 
     <!-- Desktop menu -->
-    <ul class="nav-desktop hidden items-center gap-0.5">
+    <ul class="hidden lg:flex items-center gap-0.5">
       {links.map(link => (
         <li>
           <a
@@ -44,7 +44,7 @@ const current = Astro.url.pathname;
       ))}
     </ul>
 
-    <div class="flex items-center gap-[12px]">
+    <div class="flex items-center gap-3">
       <ThemeToggle />
       <a
         href="https://discord.com/invite/XCUja4Q"
@@ -62,11 +62,11 @@ const current = Astro.url.pathname;
         aria-label="Open menu"
         aria-expanded="false"
         aria-controls="nav-mobile"
-        class="nav-toggle flex flex-col justify-center items-center w-[36px] h-[36px] shrink-0 rounded border border-border bg-bg-surface hover:border-accent/30 transition-colors duration-200"
+        class="lg:hidden flex flex-col justify-center items-center w-9 h-9 rounded border border-border bg-bg-surface hover:border-accent/30 transition-colors duration-200"
       >
-        <span class="hamburger-bar block w-[16px] h-px bg-text-secondary transition-[transform,opacity] duration-200 origin-center"></span>
-        <span class="hamburger-bar block w-[16px] h-px bg-text-secondary transition-[transform,opacity] duration-200 mt-[6px]"></span>
-        <span class="hamburger-bar block w-[16px] h-px bg-text-secondary transition-[transform,opacity] duration-200 mt-[6px]"></span>
+        <span class="hamburger-bar block w-4 h-px bg-text-secondary transition-[transform,opacity] duration-200 origin-center"></span>
+        <span class="hamburger-bar block w-4 h-px bg-text-secondary transition-[transform,opacity] duration-200 mt-1.5"></span>
+        <span class="hamburger-bar block w-4 h-px bg-text-secondary transition-[transform,opacity] duration-200 mt-1.5"></span>
       </button>
     </div>
 
@@ -75,17 +75,17 @@ const current = Astro.url.pathname;
   <!-- Mobile dropdown -->
   <div
     id="nav-mobile"
-    class="nav-mobile hidden border-t border-border bg-bg-base max-h-[calc(100dvh-3.5rem)] overflow-y-auto"
+    class="lg:hidden hidden border-t border-border bg-bg-base"
     role="navigation"
     aria-label="Mobile navigation"
   >
-    <ul class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col gap-1">
+    <ul class="max-w-6xl mx-auto px-6 py-3 flex flex-col gap-1">
       {links.map(link => (
         <li>
           <a
             href={link.href}
             class:list={[
-              'font-mono text-sm px-3 py-2.5 rounded block break-words transition-colors duration-200',
+              'font-mono text-sm px-3 py-2.5 rounded flex items-center transition-colors duration-200',
               current.startsWith(link.href)
                 ? 'text-accent bg-accent/8'
                 : 'text-text-secondary hover:text-text-primary hover:bg-white/4',
@@ -109,17 +109,6 @@ const current = Astro.url.pathname;
     </ul>
   </div>
 </header>
-
-<style>
-  .site-header {
-    container-type: inline-size;
-  }
-
-  @container (min-width: 64rem) {
-    .nav-desktop { display: flex; }
-    .nav-toggle, .nav-mobile { display: none; }
-  }
-</style>
 
 <script>
   const toggle = document.getElementById('nav-toggle') as HTMLButtonElement | null;
