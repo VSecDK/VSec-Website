@@ -141,6 +141,19 @@
 }
 
 /* ─── Prose ──────────────────────────────────────────────────────────────── */
+.reading-copy {
+  max-width: 65ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 40rem) {
+  .reading-copy {
+    font-size: 1.125rem;
+  }
+}
+
 /*
  * The post body used `prose prose-invert`, which pins the Typography plugin to
  * its dark-mode palette in BOTH themes. Explicit prose-* utilities masked that

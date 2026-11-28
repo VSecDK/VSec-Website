@@ -133,7 +133,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
             <span class="text-accent-text text-sm">##</span>
             Description
           </h2>
-          <div class="prose-cti max-w-3xl" set:html={md(description)} />
+          <div class="prose-cti reading-copy" set:html={md(description)} />
         </section>
       )}
 
@@ -153,7 +153,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
             <span class="text-accent-text text-sm">##</span>
             Security Advisory
           </h2>
-          <div class="prose-cti max-w-3xl" set:html={md(advisor)} />
+          <div class="prose-cti reading-copy" set:html={md(advisor)} />
         </section>
       )}
 
@@ -163,7 +163,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
             <span class="text-accent-text text-sm">##</span>
             Indicators of Compromise (IOC)
           </h2>
-          <div class="prose-cti font-mono text-sm" set:html={md(indicators, true)} />
+          <div class="prose-cti font-mono text-sm leading-relaxed" set:html={md(indicators, true)} />
         </section>
       )}
 
@@ -173,7 +173,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
             <span class="text-accent-text text-sm">##</span>
             Detection Rules (Yara/Sigma)
           </h2>
-          <div class="prose-cti font-mono text-sm" set:html={md(detection, true)} />
+          <div class="prose-cti font-mono text-sm leading-relaxed" set:html={md(detection, true)} />
         </section>
       )}
 
@@ -183,7 +183,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
             <span class="text-accent-text text-sm">##</span>
             References
           </h2>
-          <div class="prose-cti max-w-3xl" set:html={renderReferences(references)} />
+          <div class="prose-cti reading-copy" set:html={renderReferences(references)} />
         </section>
       )}
 
@@ -215,33 +215,33 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
   @reference "../../styles/global.css";
 
   .prose-cti {
-    @apply font-sans text-sm text-text-secondary leading-relaxed;
+    @apply text-text-secondary;
   }
-  .prose-cti p {
+  .prose-cti :global(p) {
     @apply mb-3;
   }
-  .prose-cti ul, .prose-cti ol {
+  .prose-cti :global(ul), .prose-cti :global(ol) {
     @apply mb-3 pl-5 space-y-1;
   }
-  .prose-cti ul {
+  .prose-cti :global(ul) {
     @apply list-disc;
   }
-  .prose-cti ol {
+  .prose-cti :global(ol) {
     @apply list-decimal;
   }
-  .prose-cti a {
+  .prose-cti :global(a) {
     @apply text-accent-text hover:text-accent underline underline-offset-2 transition-colors break-all;
   }
-  .prose-cti strong {
+  .prose-cti :global(strong) {
     @apply text-text-primary font-semibold;
   }
-  .prose-cti code {
+  .prose-cti :global(code) {
     @apply font-mono text-accent-text bg-accent/5 px-1 py-0.5 rounded text-xs;
   }
-  .prose-cti pre {
+  .prose-cti :global(pre) {
     @apply bg-bg-surface border border-border rounded-lg p-4 overflow-x-auto mb-3;
   }
-  .prose-cti pre code {
+  .prose-cti :global(pre code) {
     @apply bg-transparent p-0;
   }
 </style>
