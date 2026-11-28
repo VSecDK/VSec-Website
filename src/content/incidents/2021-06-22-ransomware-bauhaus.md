@@ -10,6 +10,10 @@ type: ransomware
 
 Bauhaus was hit by a significant ransomware attack with extortion pressure from Russian-linked threat actors. The company maintained operations during the attack. Recovery took approximately 7 weeks.
 
+![Bauhaus notice updated 22 June 2021, reporting that its stores remained open during the cyberattack.](/images/incidents/bauhaus-2021-notice.jpg)
+
+*Source: [Bauhaus incident update](https://www.bauhaus.dk/bauhaus-holder-abent-trods-alvorligt-hackerangreb).*
+
 ## References
 
 - [Bauhaus.dk — Official statement](https://www.bauhaus.dk/bauhaus-holder-abent-trods-alvorligt-hackerangreb)
