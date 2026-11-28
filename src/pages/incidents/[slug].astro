@@ -94,7 +94,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
         <span class="font-mono text-xs text-text-muted">{dateStr}</span>
       </div>
 
-      <h1 class="font-mono font-bold text-3xl sm:text-4xl text-text-primary mb-4 leading-tight">
+      <h1 class="font-mono font-bold text-3xl sm:text-4xl text-text-primary mb-4 leading-tight break-words">
         {title}
       </h1>
 
@@ -103,19 +103,19 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
         {entry.data.company && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
             <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Company</p>
-            <p class="font-mono text-sm text-text-primary">{entry.data.company}</p>
+            <p class="font-mono text-sm text-text-primary break-words">{entry.data.company}</p>
           </div>
         )}
         {entry.data.sector && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
             <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Sector</p>
-            <p class="font-mono text-sm text-text-primary">{entry.data.sector}</p>
+            <p class="font-mono text-sm text-text-primary break-words">{entry.data.sector}</p>
           </div>
         )}
         {entry.data.actor && entry.data.actor.toLowerCase() !== 'unknown' && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
             <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Actor</p>
-            <p class="font-mono text-sm text-text-primary">{entry.data.actor}</p>
+            <p class="font-mono text-sm text-text-primary break-words">{entry.data.actor}</p>
           </div>
         )}
       </div>
@@ -129,7 +129,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {description && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             Description
           </h2>
@@ -139,7 +139,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {timeline && timeline.toLowerCase() !== 'tbd' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-6 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-6 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             Timeline
           </h2>
@@ -149,7 +149,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {advisor && advisor.toLowerCase() !== 'tbd' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             Security Advisory
           </h2>
@@ -159,7 +159,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {indicators && indicators.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             Indicators of Compromise (IOC)
           </h2>
@@ -169,7 +169,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {detection && detection.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             Detection Rules (Yara/Sigma)
           </h2>
@@ -179,7 +179,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {references && references.toLowerCase() !== 'tbd' && references.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
             <span class="text-accent-text text-sm">##</span>
             References
           </h2>
@@ -198,7 +198,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
         href={`https://github.com/VSecDK/VSec-CTI-League/blob/main/cases/${entry.id}.md`}
         target="_blank"
         rel="noopener noreferrer"
-        class="font-mono text-xs text-text-muted hover:text-accent transition-colors flex items-center gap-1.5"
+        class="font-mono text-xs text-text-muted hover:text-accent transition-colors flex items-center gap-1.5 min-w-0 break-words"
       >
         View source on GitHub
         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">

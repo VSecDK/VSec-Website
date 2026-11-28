@@ -45,13 +45,13 @@ const coverMime = post.data.cover ? IMAGE_MIME[post.data.cover.format] ?? 'image
     <header class="mb-12 pb-8 border-b border-border">
       <div class="flex flex-wrap gap-2 mb-4">
         {post.data.tags.map((tag: string) => (
-          <span class="tag">{tag}</span>
+          <span class="tag max-w-full"><span class="min-w-0 break-words">{tag}</span></span>
         ))}
       </div>
-      <h1 class="font-mono font-bold text-3xl md:text-4xl text-text-primary leading-tight mb-4">
+      <h1 class="font-mono font-bold text-3xl md:text-4xl text-text-primary leading-tight mb-4 break-words">
         {post.data.title}
       </h1>
-      <div class="flex items-center gap-4 font-mono text-xs text-text-muted">
+      <div class="flex flex-wrap items-center gap-4 font-mono text-xs text-text-muted">
         <span>{post.data.author}</span>
         <span class="text-text-muted">·</span>
         <span>{post.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
