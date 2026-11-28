@@ -85,6 +85,11 @@
   --font-mono: "IBM Plex Mono", monospace;
   --font-sans: "IBM Plex Sans", sans-serif;
 
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5;
+
   --color-bg-base:          var(--bg-base);
   --color-bg-surface:       var(--bg-surface);
   --color-bg-elevated:      var(--bg-elevated);
@@ -121,6 +126,8 @@
 
   body {
     @apply bg-bg-base text-text-primary font-sans antialiased;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
   }
 
   ::selection {
@@ -141,6 +148,13 @@
 }
 
 /* ─── Prose ──────────────────────────────────────────────────────────────── */
+.body-copy {
+  max-width: 65ch;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
 .reading-copy {
   max-width: 65ch;
   font-size: 1.0625rem;
@@ -192,8 +206,10 @@
 
   /* Shared */
   .tag {
-    @apply inline-flex items-center px-2 py-0.5 text-xs font-mono rounded
+    @apply inline-block px-2 py-0.5 text-xs font-mono rounded
            border border-accent/30 bg-accent/5 text-accent-text tracking-wider uppercase;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   /* min-w-0: grid and flex items default to min-width:auto, which makes a card
@@ -201,6 +217,8 @@
      /learning scroll sideways on a 390px viewport. */
   .card {
     @apply bg-bg-surface border border-border rounded-lg p-6 min-w-0;
+    overflow-wrap: anywhere;
+    padding: min(1.5rem, 5vw);
     transition: border-color 0.3s, background 0.3s;
   }
 
@@ -222,6 +240,10 @@
   .btn-primary {
     @apply inline-flex items-center gap-2 px-5 py-2.5
            bg-accent text-bg-base font-mono font-semibold text-sm rounded;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-wrap: anywhere;
     transition: background 0.2s, transform 0.2s;
   }
 
@@ -234,6 +256,10 @@
   .btn-ghost {
     @apply inline-flex items-center gap-2 px-5 py-2.5
            text-text-secondary font-mono text-sm rounded border border-border;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-wrap: anywhere;
     transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.2s;
   }
 
