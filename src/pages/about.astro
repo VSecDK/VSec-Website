@@ -103,7 +103,7 @@ const moderators = allMembers
     <section class="mb-16 grid sm:grid-cols-2 gap-4">
       <div class="card">
         <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-3">Contact</p>
-        <p class="font-sans text-sm text-text-secondary leading-relaxed mb-3">
+        <p class="body-copy font-sans text-text-secondary mb-3">
           For general enquiries, reach out via email or Discord.
         </p>
         <a href="mailto:info@vsec.dk" class="font-mono text-sm text-accent-text hover:text-accent transition-colors duration-200 flex items-center gap-2">
@@ -113,7 +113,7 @@ const moderators = allMembers
       </div>
       <div class="card">
         <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-3">Corrections</p>
-        <p class="font-sans text-sm text-text-secondary leading-relaxed mb-3">
+        <p class="body-copy font-sans text-text-secondary mb-3">
           If any information on this website is confusing, incorrect, or incomplete, feel free to reach out.
           Found a security vulnerability? Please use our
           <a href="/security-policy" class="text-accent-text hover:text-accent transition-colors">security policy</a> instead.
@@ -171,7 +171,7 @@ const moderators = allMembers
                   </div>
                   <span class="font-mono text-xs text-text-muted">@{m.handle}</span>
                 </div>
-                {m.bio && <p class="font-sans text-xs text-text-secondary leading-relaxed mb-2 line-clamp-2">{m.bio}</p>}
+                {m.bio && <p class="body-copy font-sans text-text-secondary mb-2">{m.bio}</p>}
                 {socials.length > 0 && (
                   <div class="flex flex-wrap items-center gap-3 mt-1">
                     {socials.map(s => (
@@ -205,7 +205,7 @@ const moderators = allMembers
           <div class="card">
             <p class="font-mono text-2xl text-accent mb-3">{val.icon}</p>
             <h3 class="font-mono font-semibold text-text-primary mb-2">{val.title}</h3>
-            <p class="font-sans text-sm text-text-secondary leading-relaxed">{val.desc}</p>
+            <p class="body-copy font-sans text-text-secondary">{val.desc}</p>
           </div>
         ))}
       </div>
@@ -329,7 +329,7 @@ const moderators = allMembers
                 <span class="font-mono text-xs text-accent-text mt-0.5 flex-shrink-0 w-6">{step.level}</span>
                 <div>
                   <p class="font-mono text-sm text-text-primary mb-1">{step.title}</p>
-                  <p class="text-sm">{step.desc}</p>
+                  <p>{step.desc}</p>
                 </div>
               </div>
             ))}
@@ -369,7 +369,7 @@ const moderators = allMembers
     <!-- Sustainability -->
     <section class="mt-16 pt-12 border-t border-border mb-16">
       <h2 class="font-mono font-bold text-xl text-text-primary mb-2">Sustainability</h2>
-      <p class="font-sans text-sm text-text-secondary leading-relaxed mb-8">
+      <p class="body-copy font-sans text-text-secondary mb-8">
         VSec is committed to operating with a minimal footprint — technically, economically, and environmentally.
         We deliberately choose tools and providers that align with our values around responsible, sustainable operation.
       </p>
@@ -378,7 +378,7 @@ const moderators = allMembers
         <div class="card">
           <p class="font-mono text-2xl text-accent mb-3">◌</p>
           <h3 class="font-mono font-semibold text-text-primary mb-2">Minimal footprint</h3>
-          <p class="font-sans text-sm text-text-secondary leading-relaxed">
+          <p class="body-copy font-sans text-text-secondary">
             We keep our infrastructure lean. No unnecessary services, no bloated stacks.
             Every tool we run has a clear purpose and is actively used.
           </p>
@@ -386,7 +386,7 @@ const moderators = allMembers
         <div class="card">
           <p class="font-mono text-2xl text-accent mb-3">◍</p>
           <h3 class="font-mono font-semibold text-text-primary mb-2">Green technology</h3>
-          <p class="font-sans text-sm text-text-secondary leading-relaxed">
+          <p class="body-copy font-sans text-text-secondary">
             We prefer providers with a documented commitment to renewable energy and carbon neutrality.
             Cloudflare operates one of the most energy-efficient global networks, and GitHub's
             parent company Microsoft has pledged to be carbon negative by 2030.
@@ -395,7 +395,7 @@ const moderators = allMembers
         <div class="card">
           <p class="font-mono text-2xl text-accent mb-3">◎</p>
           <h3 class="font-mono font-semibold text-text-primary mb-2">UN 2030 Agenda</h3>
-          <p class="font-sans text-sm text-text-secondary leading-relaxed">
+          <p class="body-copy font-sans text-text-secondary">
             VSec is committed to supporting the{' '}
             <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener noreferrer" class="text-accent-text hover:text-accent transition-colors">
               UN 2030 Agenda for Sustainable Development
@@ -407,7 +407,7 @@ const moderators = allMembers
 
       <div class="p-5 rounded-lg border border-accent/10 bg-accent/3">
         <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-3">Why our stack is a sustainable choice</p>
-        <p class="font-sans text-sm text-text-secondary leading-relaxed">
+        <p class="body-copy font-sans text-text-secondary">
           By using <strong class="text-text-primary">static site generation with Astro</strong>, the site produces pre-rendered HTML with zero server-side compute at request time —
           dramatically reducing energy use compared to dynamic server-rendered sites.
           <strong class="text-text-primary">Cloudflare's edge network</strong> serves content from the node closest to each visitor,
@@ -422,7 +422,7 @@ const moderators = allMembers
     <!-- Infrastructure -->
     <section class="pt-12 border-t border-border">
       <h2 class="font-mono font-bold text-xl text-text-primary mb-2">Infrastructure</h2>
-      <p class="font-sans text-sm text-text-secondary leading-relaxed mb-6">
+      <p class="body-copy font-sans text-text-secondary mb-6">
         VSec is built on open, developer-friendly tooling. Everything is open source and community-maintained.
       </p>
 
@@ -492,10 +492,10 @@ const moderators = allMembers
                 <h3 class="font-mono font-semibold text-sm text-text-primary group-hover:text-accent transition-colors duration-200">
                   {item.name}
                 </h3>
-                <span class="tag text-[10px] py-0 self-start">{item.category}</span>
+                <span class="tag text-xs py-0 self-start">{item.category}</span>
               </div>
             </div>
-            <p class="font-sans text-xs text-text-secondary leading-relaxed">{item.desc}</p>
+            <p class="body-copy font-sans text-text-secondary">{item.desc}</p>
           </a>
         ))}
       </div>
@@ -504,7 +504,7 @@ const moderators = allMembers
     <!-- RSS Feeds -->
     <section class="mt-16 pt-12 border-t border-border">
       <h2 class="font-mono font-bold text-xl text-text-primary mb-2">RSS Feeds</h2>
-      <p class="font-sans text-sm text-text-secondary leading-relaxed mb-6">
+      <p class="body-copy font-sans text-text-secondary mb-6">
         Subscribe to VSec content in your favourite RSS reader. All three feeds update automatically whenever new content is published.
       </p>
       <div class="grid sm:grid-cols-3 gap-4">
@@ -535,8 +535,8 @@ const moderators = allMembers
                 {feed.title}
               </h3>
             </div>
-            <p class="font-sans text-xs text-text-secondary leading-relaxed">{feed.desc}</p>
-            <span class="font-mono text-[10px] text-sev-orange mt-auto">{feed.href}</span>
+            <p class="body-copy font-sans text-text-secondary">{feed.desc}</p>
+            <span class="font-mono text-xs text-sev-orange mt-auto">{feed.href}</span>
           </a>
         ))}
       </div>

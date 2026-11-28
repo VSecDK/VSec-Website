@@ -148,7 +148,7 @@ const stats = [
           <h3 class="font-mono font-semibold text-text-primary group-hover:text-accent transition-colors duration-200 leading-snug">
             {post.data.title}
           </h3>
-          <p class="font-sans text-sm text-text-secondary leading-relaxed flex-1">
+          <p class="body-copy font-sans text-text-secondary flex-1">
             {post.data.description}
           </p>
           <div class="flex items-center justify-between pt-2 border-t border-border">
@@ -225,7 +225,7 @@ const stats = [
           <button
             type="button"
             id="members-playpause"
-            class="font-mono text-[10px] uppercase tracking-widest text-text-muted hover:text-accent transition-colors duration-200 border border-border rounded px-2 py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            class="font-mono text-xs uppercase tracking-widest text-text-muted hover:text-accent transition-colors duration-200 border border-border rounded px-2 py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             aria-pressed="false"
           >Pause</button>
         </div>
@@ -327,7 +327,7 @@ const stats = [
                 <span class="font-mono text-xs text-text-muted">{event.data.location}</span>
               </div>
               <h3 class="font-mono font-semibold text-text-primary" lang={event.data.lang}>{event.data.title}</h3>
-              <p class="font-sans text-sm text-text-secondary mt-1" lang={event.data.lang}>{event.data.description}</p>
+              <p class="body-copy font-sans text-text-secondary mt-1" lang={event.data.lang}>{event.data.description}</p>
             </div>
             {event.data.link && (
               <a
@@ -352,7 +352,7 @@ const stats = [
         <div>
           <p class="section-label">// CTI League</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Latest incidents</h2>
-          <p class="font-sans text-sm text-text-secondary mt-1">Documented Danish cybersecurity incidents.</p>
+          <p class="body-copy font-sans text-text-secondary mt-1">Documented Danish cybersecurity incidents.</p>
         </div>
         <a href="/incidents" class="font-mono text-sm text-accent-text hover:text-accent transition-colors duration-200">
           All incidents →
@@ -371,7 +371,7 @@ const stats = [
                 {entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
               </div>
               <div class="flex-[1_1_10rem] min-w-0 flex flex-wrap items-center gap-2">
-                <span class:list={['tag text-[10px] py-0 flex-shrink-0', tc.style]}>{tc.label}</span>
+                <span class:list={['tag text-xs py-0 flex-shrink-0', tc.style]}>{tc.label}</span>
                 <span class="font-mono font-semibold text-sm text-text-primary group-hover:text-accent transition-colors duration-200 truncate">
                   {entry.data.company}
                 </span>
@@ -397,7 +397,7 @@ const stats = [
         <div>
           <p class="section-label">// Network</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Communities</h2>
-          <p class="font-sans text-sm text-text-secondary mt-1">Other places in the security community worth knowing.</p>
+          <p class="body-copy font-sans text-text-secondary mt-1">Other places in the security community worth knowing.</p>
         </div>
         <a href="/communities" class="font-mono text-sm text-accent-text hover:text-accent transition-colors duration-200">
           See all →
@@ -444,12 +444,12 @@ const stats = [
                   <span class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-accent" title="Featured"></span>
                 )}
               </div>
-              <p class="font-sans text-xs text-text-secondary leading-relaxed line-clamp-2">
+              <p class="body-copy font-sans text-text-secondary">
                 {c.data.description}
               </p>
               <div class="flex flex-wrap gap-1.5 mt-2">
                 {c.data.tags.slice(0, 3).map(tag => (
-                  <span class="tag text-[10px] py-0">{tag}</span>
+                  <span class="tag text-xs py-0">{tag}</span>
                 ))}
               </div>
             </div>
@@ -480,7 +480,7 @@ const stats = [
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-16 text-center">
       <p class="section-label justify-center flex mb-3">// Thank you for your support</p>
-      <p class="font-sans text-sm text-text-secondary max-w-lg mx-auto leading-relaxed mb-10">
+      <p class="body-copy font-sans text-text-secondary max-w-lg mx-auto mb-10">
         VSec is a non-profit community run by volunteers. We are grateful for the support from
         our sponsors, who make it possible to host events, run infrastructure, and grow
         as a community.
@@ -503,7 +503,7 @@ const stats = [
               ) : (
                 <span class="font-mono font-semibold text-text-primary">{s.data.name}</span>
               )}
-              <span class="font-mono text-[10px] tracking-widest uppercase text-text-muted">
+              <span class="font-mono text-xs tracking-widest uppercase text-text-muted">
                 {tierLabel[s.data.tier]}
               </span>
             </a>
