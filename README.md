@@ -83,19 +83,6 @@ npm run build
 npm run preview
 ```
 
-Use `.body-copy` for short descriptions and `.reading-copy` for long-form text;
-both limit line length and use a readable line height. Shared small-text tokens
-are reserved for metadata and controls.
-
-With the dev or preview server running, `npm run test:reflow` checks the main
-page families and one post and incident detail at 320, 390, 768 and 1280px,
-with both themes and 100% and 200% root text size. It also checks past-event
-title contrast and mobile navigation using Chrome, Chromium, or Edge. This
-simulates enlarged root text; it is not a substitute for browser zoom or a
-visual accessibility review. Set `BROWSER_PATH` if the browser is not installed in a standard
-location, and `REFLOW_BASE_URL` if the server is not at `http://127.0.0.1:4321`.
-The check requires Node.js 22 or newer.
-
 ---
 
 ## Contributing content

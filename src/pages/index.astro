@@ -79,7 +79,6 @@ const stats = [
 
 <Layout title="Home" description="VSec – The Danish non-profit infosec community">
 
-  <div class="[overflow-wrap:anywhere]">
   <!-- Hero -->
   <section class="relative overflow-hidden border-b border-border">
     <!-- Grid background -->
@@ -127,7 +126,7 @@ const stats = [
 
   <!-- Latest posts -->
   <section class="max-w-6xl mx-auto px-6 py-20">
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+    <div class="flex items-end justify-between mb-10">
       <div>
         <p class="section-label">// Community</p>
         <h2 class="font-mono font-bold text-2xl text-text-primary">Latest posts</h2>
@@ -148,7 +147,7 @@ const stats = [
           <h3 class="font-mono font-semibold text-text-primary group-hover:text-accent transition-colors duration-200 leading-snug">
             {post.data.title}
           </h3>
-          <p class="body-copy font-sans text-text-secondary flex-1">
+          <p class="font-sans text-sm text-text-secondary leading-relaxed flex-1">
             {post.data.description}
           </p>
           <div class="flex items-center justify-between pt-2 border-t border-border">
@@ -165,7 +164,7 @@ const stats = [
   <!-- Members -->
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-20">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div class="flex items-end justify-between mb-10">
         <div>
           <p class="section-label">// Community</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Verified members</h2>
@@ -209,7 +208,7 @@ const stats = [
       </div>
 
       {memberPages.length > 1 && (
-        <div class="flex flex-wrap justify-center items-center gap-4 mt-8">
+        <div class="flex justify-center items-center gap-4 mt-8">
           <div id="members-dots" class="flex items-center gap-2" role="group" aria-label="Member pages">
             {memberPages.map((_, i) => (
               <button
@@ -225,7 +224,7 @@ const stats = [
           <button
             type="button"
             id="members-playpause"
-            class="font-mono text-xs uppercase tracking-widest text-text-muted hover:text-accent transition-colors duration-200 border border-border rounded px-2 py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            class="font-mono text-[10px] uppercase tracking-widest text-text-muted hover:text-accent transition-colors duration-200 border border-border rounded px-2 py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             aria-pressed="false"
           >Pause</button>
         </div>
@@ -300,7 +299,7 @@ const stats = [
   <!-- Upcoming events -->
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-20">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div class="flex items-end justify-between mb-10">
         <div>
           <p class="section-label">// Calendar</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Upcoming events</h2>
@@ -322,12 +321,12 @@ const stats = [
               </p>
             </div>
             <div class="flex-1 min-w-0">
-              <div class="flex flex-wrap items-center gap-3 mb-1">
+              <div class="flex items-center gap-3 mb-1">
                 <span class="tag">{event.data.type}</span>
                 <span class="font-mono text-xs text-text-muted">{event.data.location}</span>
               </div>
               <h3 class="font-mono font-semibold text-text-primary" lang={event.data.lang}>{event.data.title}</h3>
-              <p class="body-copy font-sans text-text-secondary mt-1" lang={event.data.lang}>{event.data.description}</p>
+              <p class="font-sans text-sm text-text-secondary mt-1" lang={event.data.lang}>{event.data.description}</p>
             </div>
             {event.data.link && (
               <a
@@ -348,11 +347,11 @@ const stats = [
   <!-- Latest incidents -->
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-20">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div class="flex items-end justify-between mb-10">
         <div>
           <p class="section-label">// CTI League</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Latest incidents</h2>
-          <p class="body-copy font-sans text-text-secondary mt-1">Documented Danish cybersecurity incidents.</p>
+          <p class="font-sans text-sm text-text-secondary mt-1">Documented Danish cybersecurity incidents.</p>
         </div>
         <a href="/incidents" class="font-mono text-sm text-accent-text hover:text-accent transition-colors duration-200">
           All incidents →
@@ -365,13 +364,13 @@ const stats = [
           return (
             <a
               href={`/incidents/${entry.id}`}
-              class="card group flex flex-wrap items-start gap-4 hover:border-accent/20 transition-colors duration-200"
+              class="card group flex items-start gap-4 hover:border-accent/20 transition-colors duration-200"
             >
-              <div class="flex-shrink-0 font-mono text-xs text-text-muted pt-0.5 sm:w-24 max-w-full">
+              <div class="flex-shrink-0 font-mono text-xs text-text-muted pt-0.5 w-24">
                 {entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
               </div>
-              <div class="flex-[1_1_10rem] min-w-0 flex flex-wrap items-center gap-2">
-                <span class:list={['tag text-xs py-0 flex-shrink-0', tc.style]}>{tc.label}</span>
+              <div class="flex-1 min-w-0 flex flex-wrap items-center gap-2">
+                <span class:list={['tag text-[10px] py-0 flex-shrink-0', tc.style]}>{tc.label}</span>
                 <span class="font-mono font-semibold text-sm text-text-primary group-hover:text-accent transition-colors duration-200 truncate">
                   {entry.data.company}
                 </span>
@@ -393,11 +392,11 @@ const stats = [
   <!-- Communities -->
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-20">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div class="flex items-end justify-between mb-10">
         <div>
           <p class="section-label">// Network</p>
           <h2 class="font-mono font-bold text-2xl text-text-primary">Communities</h2>
-          <p class="body-copy font-sans text-text-secondary mt-1">Other places in the security community worth knowing.</p>
+          <p class="font-sans text-sm text-text-secondary mt-1">Other places in the security community worth knowing.</p>
         </div>
         <a href="/communities" class="font-mono text-sm text-accent-text hover:text-accent transition-colors duration-200">
           See all →
@@ -410,7 +409,7 @@ const stats = [
             href={c.data.link}
             target="_blank"
             rel="noopener noreferrer"
-            class="card group flex flex-wrap items-start gap-4"
+            class="card group flex items-start gap-4"
           >
             <!-- Logo / fallback (index) -->
             <div class="flex-shrink-0 w-10 h-10 rounded border border-border bg-bg-elevated flex items-center justify-center overflow-hidden">
@@ -435,7 +434,7 @@ const stats = [
               )}
             </div>
 
-            <div class="flex-[1_1_10rem] min-w-0">
+            <div class="flex-1 min-w-0">
               <div class="flex items-center gap-2 mb-1">
                 <h3 class="font-mono font-semibold text-sm text-text-primary group-hover:text-accent transition-colors duration-200 truncate">
                   {c.data.name}
@@ -444,12 +443,12 @@ const stats = [
                   <span class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-accent" title="Featured"></span>
                 )}
               </div>
-              <p class="body-copy font-sans text-text-secondary">
+              <p class="font-sans text-xs text-text-secondary leading-relaxed line-clamp-2">
                 {c.data.description}
               </p>
               <div class="flex flex-wrap gap-1.5 mt-2">
                 {c.data.tags.slice(0, 3).map(tag => (
-                  <span class="tag text-xs py-0">{tag}</span>
+                  <span class="tag text-[10px] py-0">{tag}</span>
                 ))}
               </div>
             </div>
@@ -480,7 +479,7 @@ const stats = [
   <section class="border-t border-border">
     <div class="max-w-6xl mx-auto px-6 py-16 text-center">
       <p class="section-label justify-center flex mb-3">// Thank you for your support</p>
-      <p class="body-copy font-sans text-text-secondary max-w-lg mx-auto mb-10">
+      <p class="font-sans text-sm text-text-secondary max-w-lg mx-auto leading-relaxed mb-10">
         VSec is a non-profit community run by volunteers. We are grateful for the support from
         our sponsors, who make it possible to host events, run infrastructure, and grow
         as a community.
@@ -503,7 +502,7 @@ const stats = [
               ) : (
                 <span class="font-mono font-semibold text-text-primary">{s.data.name}</span>
               )}
-              <span class="font-mono text-xs tracking-widest uppercase text-text-muted">
+              <span class="font-mono text-[10px] tracking-widest uppercase text-text-muted">
                 {tierLabel[s.data.tier]}
               </span>
             </a>
@@ -520,5 +519,4 @@ const stats = [
     </div>
   </section>
 
-  </div>
 </Layout>

@@ -94,7 +94,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
         <span class="font-mono text-xs text-text-muted">{dateStr}</span>
       </div>
 
-      <h1 class="font-mono font-bold text-3xl sm:text-4xl text-text-primary mb-4 leading-tight break-words">
+      <h1 class="font-mono font-bold text-3xl sm:text-4xl text-text-primary mb-4 leading-tight">
         {title}
       </h1>
 
@@ -102,20 +102,20 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-6">
         {entry.data.company && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Company</p>
-            <p class="font-mono text-sm text-text-primary break-words">{entry.data.company}</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Company</p>
+            <p class="font-mono text-sm text-text-primary">{entry.data.company}</p>
           </div>
         )}
         {entry.data.sector && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Sector</p>
-            <p class="font-mono text-sm text-text-primary break-words">{entry.data.sector}</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Sector</p>
+            <p class="font-mono text-sm text-text-primary">{entry.data.sector}</p>
           </div>
         )}
         {entry.data.actor && entry.data.actor.toLowerCase() !== 'unknown' && (
           <div class="bg-bg-surface border border-border rounded-lg px-4 py-3">
-            <p class="font-mono text-xs text-text-muted uppercase tracking-widest mb-1">Actor</p>
-            <p class="font-mono text-sm text-text-primary break-words">{entry.data.actor}</p>
+            <p class="font-mono text-[10px] text-text-muted uppercase tracking-widest mb-1">Actor</p>
+            <p class="font-mono text-sm text-text-primary">{entry.data.actor}</p>
           </div>
         )}
       </div>
@@ -129,17 +129,17 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {description && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             Description
           </h2>
-          <div class="prose-cti reading-copy" set:html={md(description)} />
+          <div class="prose-cti max-w-3xl" set:html={md(description)} />
         </section>
       )}
 
       {timeline && timeline.toLowerCase() !== 'tbd' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-6 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-6 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             Timeline
           </h2>
@@ -149,41 +149,41 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
 
       {advisor && advisor.toLowerCase() !== 'tbd' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             Security Advisory
           </h2>
-          <div class="prose-cti reading-copy" set:html={md(advisor)} />
+          <div class="prose-cti max-w-3xl" set:html={md(advisor)} />
         </section>
       )}
 
       {indicators && indicators.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             Indicators of Compromise (IOC)
           </h2>
-          <div class="prose-cti font-mono text-sm leading-relaxed" set:html={md(indicators, true)} />
+          <div class="prose-cti font-mono text-sm" set:html={md(indicators, true)} />
         </section>
       )}
 
       {detection && detection.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             Detection Rules (Yara/Sigma)
           </h2>
-          <div class="prose-cti font-mono text-sm leading-relaxed" set:html={md(detection, true)} />
+          <div class="prose-cti font-mono text-sm" set:html={md(detection, true)} />
         </section>
       )}
 
       {references && references.toLowerCase() !== 'tbd' && references.toLowerCase() !== 'unknown' && (
         <section>
-          <h2 class="font-mono font-semibold text-text-primary mb-4 flex flex-wrap items-center gap-3 break-words">
+          <h2 class="font-mono font-semibold text-text-primary mb-4 flex items-center gap-3">
             <span class="text-accent-text text-sm">##</span>
             References
           </h2>
-          <div class="prose-cti reading-copy" set:html={renderReferences(references)} />
+          <div class="prose-cti max-w-3xl" set:html={renderReferences(references)} />
         </section>
       )}
 
@@ -198,7 +198,7 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
         href={`https://github.com/VSecDK/VSec-CTI-League/blob/main/cases/${entry.id}.md`}
         target="_blank"
         rel="noopener noreferrer"
-        class="font-mono text-xs text-text-muted hover:text-accent transition-colors flex items-center gap-1.5 min-w-0 break-words"
+        class="font-mono text-xs text-text-muted hover:text-accent transition-colors flex items-center gap-1.5"
       >
         View source on GitHub
         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -215,33 +215,33 @@ const metaDescription = `${tc.label} incident: ${entry.data.company}.` +
   @reference "../../styles/global.css";
 
   .prose-cti {
-    @apply text-text-secondary;
+    @apply font-sans text-sm text-text-secondary leading-relaxed;
   }
-  .prose-cti :global(p) {
+  .prose-cti p {
     @apply mb-3;
   }
-  .prose-cti :global(ul), .prose-cti :global(ol) {
+  .prose-cti ul, .prose-cti ol {
     @apply mb-3 pl-5 space-y-1;
   }
-  .prose-cti :global(ul) {
+  .prose-cti ul {
     @apply list-disc;
   }
-  .prose-cti :global(ol) {
+  .prose-cti ol {
     @apply list-decimal;
   }
-  .prose-cti :global(a) {
+  .prose-cti a {
     @apply text-accent-text hover:text-accent underline underline-offset-2 transition-colors break-all;
   }
-  .prose-cti :global(strong) {
+  .prose-cti strong {
     @apply text-text-primary font-semibold;
   }
-  .prose-cti :global(code) {
+  .prose-cti code {
     @apply font-mono text-accent-text bg-accent/5 px-1 py-0.5 rounded text-xs;
   }
-  .prose-cti :global(pre) {
+  .prose-cti pre {
     @apply bg-bg-surface border border-border rounded-lg p-4 overflow-x-auto mb-3;
   }
-  .prose-cti :global(pre code) {
+  .prose-cti pre code {
     @apply bg-transparent p-0;
   }
 </style>

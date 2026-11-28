@@ -4,19 +4,19 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="border-t border-border mt-24">
-  <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row md:flex-wrap items-center justify-between gap-6">
+  <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
 
-    <div class="flex flex-col items-center md:items-start gap-1 min-w-0 max-w-full">
+    <div class="flex flex-col items-center md:items-start gap-1">
       <a href="/" class="font-mono font-semibold text-text-primary text-sm">
         <span class="text-accent">[</span>VSec<span class="text-accent">]</span>
       </a>
-      <p class="font-mono text-xs text-text-muted text-center md:text-left">Non-profit Danish infosec community</p>
-      <div class="flex flex-wrap justify-center items-center gap-3 mt-1">
-        <a href="/security-policy" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200">Security</a>
+      <p class="font-mono text-xs text-text-muted">Non-profit Danish infosec community</p>
+      <div class="flex items-center gap-3 mt-1">
+        <a href="/security-policy" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200">Security</a>
         <span class="text-text-muted text-xs">&middot;</span>
-        <a href="/privacy" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200">Privacy</a>
+        <a href="/privacy" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200">Privacy</a>
         <span class="text-text-muted text-xs">&middot;</span>
-        <a href="/about#code-of-conduct" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200">Code of conduct</a>
+        <a href="/about#code-of-conduct" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200">Code of conduct</a>
       </div>
     </div>
 
@@ -35,20 +35,20 @@ const year = new Date().getFullYear();
       </a>
     </div>
 
-    <div class="flex flex-col items-center md:items-end gap-1.5 min-w-0 max-w-full">
+    <div class="flex flex-col items-center md:items-end gap-1.5">
       <p class="font-mono text-xs text-text-muted">© {year} VSec</p>
-      <div class="flex flex-wrap justify-center items-center gap-3">
-        <a href="/rss/posts.xml" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Posts RSS feed">
+      <div class="flex items-center gap-3">
+        <a href="/rss/posts.xml" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Posts RSS feed">
           <Icon name="rss" size={11} class="text-sev-orange" />
           Posts
         </a>
         <span class="text-text-muted text-xs">·</span>
-        <a href="/rss/incidents.xml" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Incidents RSS feed">
+        <a href="/rss/incidents.xml" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Incidents RSS feed">
           <Icon name="rss" size={11} class="text-sev-orange" />
           Incidents
         </a>
         <span class="text-text-muted text-xs">·</span>
-        <a href="/rss/events.xml" class="font-mono text-xs text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Events RSS feed">
+        <a href="/rss/events.xml" class="font-mono text-[10px] text-text-muted hover:text-accent transition-colors duration-200 flex items-center gap-1" title="Events RSS feed">
           <Icon name="rss" size={11} class="text-sev-orange" />
           Events
         </a>

@@ -59,7 +59,7 @@ const sortedGroups = order
                 href={c.data.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="card group flex flex-wrap items-start gap-4"
+                class="card group flex items-start gap-4"
                 data-search-text={`${c.data.name} ${c.data.description} ${c.data.tags.join(' ')} ${c.data.country ?? ''}`.toLowerCase()}
               >
                 <!-- Logo / fallback -->
@@ -87,23 +87,23 @@ const sortedGroups = order
                   )}
                 </div>
 
-                <div class="flex-[1_1_10rem] min-w-0">
-                  <div class="flex flex-wrap items-center gap-2 mb-1">
-                    <h3 class="font-mono font-semibold text-base text-text-primary group-hover:text-accent transition-colors duration-200 min-w-0 break-words">
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center gap-2 mb-1">
+                    <h3 class="font-mono font-semibold text-sm text-text-primary group-hover:text-accent transition-colors duration-200 truncate min-w-0">
                       {c.data.name}
                     </h3>
                     {c.data.featured && (
-                      <span class="flex-shrink-0 inline-flex items-center px-1.5 py-0.5 text-xs font-mono rounded border border-accent/20 bg-accent/5 text-accent-text leading-none">
+                      <span class="flex-shrink-0 inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono rounded border border-accent/20 bg-accent/5 text-accent-text leading-none">
                         featured
                       </span>
                     )}
                   </div>
-                  <p class="body-copy font-sans text-text-secondary mb-2">
+                  <p class="font-sans text-xs text-text-secondary leading-relaxed line-clamp-2 mb-2">
                     {c.data.description}
                   </p>
                   <div class="flex flex-wrap gap-1.5">
                     {c.data.tags.map(tag => (
-                      <span class="tag text-xs py-0">{tag}</span>
+                      <span class="tag text-[10px] py-0">{tag}</span>
                     ))}
                   </div>
                 </div>
@@ -115,9 +115,9 @@ const sortedGroups = order
     </div>
 
     <!-- Add community -->
-    <div class="mt-16 p-4 sm:p-8 rounded-lg border border-dashed border-border text-center">
+    <div class="mt-16 p-8 rounded-lg border border-dashed border-border text-center">
       <p class="font-mono text-sm text-text-primary mb-1">Know a community that's missing?</p>
-      <p class="body-copy font-sans text-text-muted mb-5">
+      <p class="font-sans text-xs text-text-muted mb-5">
         Create a new markdown file in <code class="font-mono text-accent-text">src/content/communities/</code> and open a pull request.
       </p>
       <a href="https://github.com/VSecDK" target="_blank" rel="noopener noreferrer" class="btn-primary text-sm">

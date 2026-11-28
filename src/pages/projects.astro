@@ -90,7 +90,7 @@ const statusStyle: Record<string, string> = {
               </div>
 
               <!-- Description -->
-              <p class="body-copy font-sans text-text-secondary flex-1">
+              <p class="font-sans text-sm text-text-secondary leading-relaxed flex-1 line-clamp-2">
                 {repo.description ?? 'No description.'}
               </p>
 
@@ -98,7 +98,7 @@ const statusStyle: Record<string, string> = {
               {repo.topics.length > 0 && (
                 <div class="flex flex-wrap gap-1.5">
                   {repo.topics.slice(0, 5).map(t => (
-                    <span class="tag text-xs py-0">{t}</span>
+                    <span class="tag text-[10px] py-0">{t}</span>
                   ))}
                 </div>
               )}
