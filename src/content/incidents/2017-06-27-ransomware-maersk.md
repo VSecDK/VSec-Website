@@ -3,14 +3,14 @@ company: Mærsk
 sector: Logistics
 actor: NotPetya
 date: 2017-06-27
-type: ransomware
+type: supply-chain
 ---
 
 ## Description
 
-The NotPetya ransomware attack hit Mærsk and caused a complete shutdown of container terminals globally. The company was forced to rebuild its entire infrastructure from scratch. The attack cost the company billions of DKK and is considered one of the most destructive cyberattacks in history.
+NotPetya, destructive malware commonly described as ransomware, hit Mærsk on 27 June 2017 after spreading through a trojanized update to the M.E.Doc accounting software. It disrupted operations at several Mærsk divisions, including Maersk Line, Damco, and APM Terminals; several container terminals were affected, but the available reporting does not support a complete shutdown of all terminals or all Mærsk operations. Mærsk rebuilt its IT infrastructure, and the financial impact was estimated in the billions of DKK.
 
-The attack is attributed to a state-sponsored actor. NotPetya spread via a trojanized update to the M.E.Doc accounting software.
+The UK government attributed the destructive attack to the Russian military.
 
 ## References
 
@@ -22,6 +22,7 @@ The attack is attributed to a state-sponsored actor. NotPetya spread via a troja
 - [Version2 — Mærsk topchef: vi geninstallerede komplet infrastruktur](https://www.version2.dk/artikel/maersk-topchef-vi-geninstallerede-komplet-infrastruktur-efter-notpetya-1084161)
 - [Version2 — NotPetya koster Mærsk milliardbeløb](https://www.version2.dk/artikel/notpetya-cyberangreb-koster-maersk-milliardbeloeb-1079124)
 - [Version2 — Mærsk opjusterer omkostninger](https://www.version2.dk/artikel/maersk-opjusterer-omkostninger-efter-notpetya-angreb-1082460)
+- [UK Government — Foreign Office Minister condemns Russia for NotPetya attacks](https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks)
 - [gvnshtn.com — Mærsk & NotPetya deep-dive](https://gvnshtn.com/maersk-me-notpetya/)
 - [Darknet Diaries — Episode 54](https://darknetdiaries.com/episode/54/)
 - [New York Fed — Staff Report](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr937.pdf)
