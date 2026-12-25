@@ -75,7 +75,7 @@ async function downloadLogo(url) {
   try {
     const res = await fetch(url, {
       headers: { 'User-Agent': 'VSec-Website-Build' },
-      redirect: 'follow',
+      redirect: 'error',
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     });
     if (!res.ok) { console.log(`  fail  ${url} (${res.status})`); return null; }
