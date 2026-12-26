@@ -50,14 +50,14 @@ const uid = `sf-${listId}`;
 
       items.forEach(item => {
         const text = (item.getAttribute('data-search-text') || '').toLowerCase();
-        const show = !query || text.includes(query);
+        const show = !item.hidden && (!query || text.includes(query));
         item.style.display = show ? '' : 'none';
         if (show) visibleCount++;
       });
 
       list!.querySelectorAll<HTMLElement>('[data-search-section]').forEach(section => {
         const hasVisible = Array.from(section.querySelectorAll<HTMLElement>('[data-search-text]'))
-          .some(el => el.style.display !== 'none');
+          .some(el => !el.hidden && el.style.display !== 'none');
         section.style.display = hasVisible ? '' : 'none';
       });
 
@@ -66,6 +66,8 @@ const uid = `sf-${listId}`;
     }
 
     input.addEventListener('input', applyFilter);
+    list.addEventListener('events-updated', applyFilter);
+    applyFilter();
 
     clearBtn.addEventListener('click', () => {
       input!.value = '';
