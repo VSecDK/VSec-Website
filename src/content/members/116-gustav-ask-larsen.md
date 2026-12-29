@@ -1,7 +1,7 @@
 ---
 name: Gustav Ask Larsen
 handle: GAL
-bio: "Cyberanalytiker @ Sundhedsdatastyrelsen"
+bio: "Cyber Analyst @ Sundhedsdatastyrelsen"
 roles: ["Verified"]
 verified: true
 featured: false

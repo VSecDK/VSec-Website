@@ -3,6 +3,8 @@ company: Nordex Food
 sector: Food / Cheese Production
 actor: Conti (unverified claim)
 date: 2022-03-19
+datePrecision: unknown
+dateLabel: "Incident date unverified"
 type: unknown
 ---
 

@@ -8,7 +8,9 @@ type: ransomware
 
 ## Description
 
-Lokaltog A/S (regional Danish railways) was hit by Black Basta ransomware. The company was reportedly also hit by ransomware the previous year (2021).
+Lokaltog A/S (regional Danish railways) was hit by Black Basta ransomware on 24 June 2022. Its administrative systems were affected, but the company said the separate train-operation systems were not disrupted. Lokaltog restored systems from backups, and later confirmed that company data had been published. Version2 reported that the leaked material included salary information for all 470 employees.
+
+The company said it had also suffered a ransomware attack in 2021; the precise date and scope of that earlier incident need verification.
 
 ## Timeline
 
@@ -19,5 +21,5 @@ Lokaltog A/S (regional Danish railways) was hit by Black Basta ransomware. The c
 ## References
 
 - [Red Packet Security — Black Basta victim: Lokaltog](https://www.redpacketsecurity.com/black-basta-ransomware-victim-lokaltog/)
-- [Version2 — Sjællandske lokalbaner hacket af nyt digitalt kartel](https://www.version2.dk/artikel/sjaellandske-lokalbaner-hacket-af-nyt-digitalt-kartel)
-- [Version2 — Lokaltog taler ud om ransomwareangreb](https://www.version2.dk/artikel/lokaltog-taler-ud-om-ransomwareangreb-blev-ogsaa-ramt-sidste-aar)
+- [Version2 — Zealand local railway hacked by new criminal group (translated description)](https://www.version2.dk/artikel/sjaellandske-lokalbaner-hacket-af-nyt-digitalt-kartel) <!-- Original title: Sjællandske lokalbaner hacket af nyt digitalt kartel -->
+- [Version2 — Lokaltog discusses ransomware attack (translated description)](https://www.version2.dk/artikel/lokaltog-taler-ud-om-ransomwareangreb-blev-ogsaa-ramt-sidste-aar) <!-- Original title: Lokaltog taler ud om ransomwareangreb -->

@@ -1,7 +1,7 @@
 ---
 name: Frederik Leed
 handle: Psynoz
-bio: "IT-arkitekt @ Nykredit"
+bio: "IT Architect @ Nykredit"
 roles: ["Verified"]
 verified: true
 featured: false

@@ -54,7 +54,15 @@ function renderReferences(text: string): string {
   return renderMarkdown(withLinks);
 }
 
-const dateStr = entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const dateStr = entry.data.dateLabel ?? (
+  entry.data.datePrecision === 'unknown'
+    ? 'Date unverified'
+    : entry.data.date.toLocaleDateString('en-GB', {
+        ...(entry.data.datePrecision === 'day' ? { day: 'numeric' as const } : {}),
+        month: 'long',
+        year: 'numeric',
+      })
+);
 
 // The meta description took a raw slice of the markdown body, so any markup or
 // markdown syntax in the source leaked into <meta content="...">. Flatten it to

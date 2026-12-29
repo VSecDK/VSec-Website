@@ -7,4 +7,4 @@ type: "conference"
 link: "https://www.computerworld.dk/partner/132099/cyber-security-festival-2026"
 ---
 
-Cyber Security Festival 2026 handler om cybersikkerhed som samfundssikkerhed.
+Cyber Security Festival 2026 focuses on cybersecurity as a matter of societal security.

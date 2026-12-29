@@ -21,5 +21,5 @@ The Datatilsynet said the incident report described a large number of automated 
 
 ## References
 
-- [Ministry of Higher Education and Science — Omfattende uautoriseret adgang til borgeres CPR-oplysninger](https://ufm.dk/aktuelt/pressemeddelelser/2026/oktober/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger/)
-- [Datatilsynet — Datatilsynet er opmærksom på sag om opslag i CPR](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/okt/datatilsynet-er-opmaerksom-paa-sag-om-opslag-i-cpr)
+- [Ministry of Higher Education and Science — Extensive unauthorised access to citizens’ CPR information (translated description)](https://ufm.dk/aktuelt/pressemeddelelser/2026/oktober/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger/) <!-- Original title: Omfattende uautoriseret adgang til borgeres CPR-oplysninger -->
+- [Datatilsynet — Data protection authority aware of CPR lookup case (translated description)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/okt/datatilsynet-er-opmaerksom-paa-sag-om-opslag-i-cpr) <!-- Original title: Datatilsynet er opmærksom på sag om opslag i CPR -->

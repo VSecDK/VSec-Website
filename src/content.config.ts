@@ -69,9 +69,7 @@ const events = defineCollection({
     type: z.enum(['meetup', 'ctf', 'workshop', 'conference']),
     link: webUrl.optional(),
     linkLabel: z.enum(['Register', 'Details']).default('Register'),
-    // Roughly half the listings are Danish while the page is lang="en".
-    // Marking the language lets a screen reader switch voice (WCAG 3.1.2).
-    lang: z.enum(['en', 'da']).default('en'),
+    lang: z.literal('en').default('en'),
   }),
 });
 
@@ -149,6 +147,8 @@ const incidents = defineCollection({
     sector:  z.string().optional(),
     actor:   z.string().optional(),
     date:    z.coerce.date(),
+    datePrecision: z.enum(['day', 'month', 'unknown']).default('day'),
+    dateLabel: z.string().optional(),
     type:    z.enum(INCIDENT_TYPES),
   }),
 });

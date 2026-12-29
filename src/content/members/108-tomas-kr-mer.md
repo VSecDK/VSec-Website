@@ -1,7 +1,7 @@
 ---
 name: Tomas Kræmer
 handle: Peliqua
-bio: "IT-Systemtekniker / SecOps Konsulent @ Spar Nord"
+bio: "IT Systems Technician / SecOps Consultant @ Spar Nord"
 roles: ["Verified"]
 verified: true
 featured: false

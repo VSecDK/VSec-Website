@@ -17,13 +17,13 @@ The incident was one of the most extensive supply-chain attacks in history.
 ## References
 
 - [FireEye — SUNBURST backdoor](https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html)
-- [Version2 — Store danske virksomheder ramt](https://www.version2.dk/artikel/store-danske-virksomheder-ramt-hackerangreb-1091780)
+- [Version2 — Major Danish companies affected (translated description)](https://www.version2.dk/artikel/store-danske-virksomheder-ramt-hackerangreb-1091780) <!-- Original title: Store danske virksomheder ramt -->
 - [CFCS / SAMSIK — SolarWinds: State-sponsored global software supply chain attack](https://samsik.dk/publikation/solarwinds-state-sponsored-global-software-supply-chain-attack/)
 - [BleepingComputer — SolarWinds tag](https://www.bleepingcomputer.com/tag/solarwinds/)
-- [Version2 — BEC, COWI, kommuner ramt](https://www.version2.dk/artikel/bec-cowi-kommuner-ramt-solarwinds-vi-heldige-at-vi-ikke-var-direkte-maal-1092213)
-- [Version2 — Vestforbrændingen ramt](https://www.version2.dk/artikel/vestforbraendingen-ramt-solarwinds-hack-1091832)
-- [Version2 — Statens IT myndigheder ramt](https://www.version2.dk/artikel/to-doedsstraaler-sendt-ud-statens-it-myndigheder-ramt-solarwinds-angrebet-1092138)
+- [Version2 — BEC, COWI and municipalities affected (translated description)](https://www.version2.dk/artikel/bec-cowi-kommuner-ramt-solarwinds-vi-heldige-at-vi-ikke-var-direkte-maal-1092213) <!-- Original title: BEC, COWI, kommuner ramt -->
+- [Version2 — Vestforbrændingen affected (translated description)](https://www.version2.dk/artikel/vestforbraendingen-ramt-solarwinds-hack-1091832) <!-- Original title: Vestforbrændingen ramt -->
+- [Version2 — Public authorities using Statens IT affected (translated description)](https://www.version2.dk/artikel/to-doedsstraaler-sendt-ud-statens-it-myndigheder-ramt-solarwinds-angrebet-1092138) <!-- Original title: Statens IT myndigheder ramt -->
 - [Finans.dk — SAS among affected companies](https://finans.dk/erhverv/ECE12777340/sas-er-blandt-ramte-selskaber-i-stort-hackerangreb/)
-- [Version2 — Danmarks Nationalbank hacket](https://www.version2.dk/artikel/danmarks-nationalbank-hacket-led-verdens-mest-sofistikerede-hackerangreb-1092886)
+- [Version2 — Danmarks Nationalbank hacked (translated description)](https://www.version2.dk/artikel/danmarks-nationalbank-hacket-led-verdens-mest-sofistikerede-hackerangreb-1092886) <!-- Original title: Danmarks Nationalbank hacket -->
 - [Reuters — Denmark's central bank exposed to SolarWinds hack](https://www.reuters.com/technology/denmarks-central-bank-exposed-solarwinds-hack-media-report-says-2021-06-29/)
-- [Version2 — Sådan gennemhullede ukendte hackere Danmarks it-sikkerhed med spredehagl](https://www.version2.dk/artikel/saadan-gennemhullede-ukendte-hackere-danmarks-it-sikkerhed-med-spredehagl)
+- [Version2 — How unknown hackers targeted Danish IT security (translated description)](https://www.version2.dk/artikel/saadan-gennemhullede-ukendte-hackere-danmarks-it-sikkerhed-med-spredehagl) <!-- Original title: Sådan gennemhullede ukendte hackere Danmarks it-sikkerhed med spredehagl -->

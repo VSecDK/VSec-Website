@@ -1,7 +1,7 @@
 ---
 name: Martin Nielsen
 handle: MNI
-bio: "Systemkonsulent @ netIP"
+bio: "Systems Consultant @ netIP"
 roles: ["Verified"]
 verified: true
 featured: false

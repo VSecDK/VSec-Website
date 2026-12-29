@@ -1,7 +1,7 @@
 ---
 name: Sebastian Birk
 handle: BirkeP
-bio: "IT-Sikkerhedsmedarbejder @ Dagrofa ApS"
+bio: "IT Security Officer @ Dagrofa ApS"
 roles: ["Verified"]
 verified: true
 featured: false

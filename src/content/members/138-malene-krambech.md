@@ -1,7 +1,7 @@
 ---
 name: Malene Krambech
 handle: "Mrs Spock"
-bio: "IT-sikkerheds konsulent @ Region Syddanmark"
+bio: "IT Security Consultant @ Region Syddanmark"
 roles: ["Verified"]
 verified: true
 featured: false

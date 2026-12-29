@@ -1,7 +1,7 @@
 ---
 name: Christopher Buch
 handle: Christopher
-bio: "IT-Sikkerhedskonsulent @ Region Syddanmark"
+bio: "IT Security Consultant @ Region Syddanmark"
 roles: ["Verified"]
 verified: true
 featured: false

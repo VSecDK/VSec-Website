@@ -3,6 +3,8 @@ company: Tureby-Alkestrup Vandværk (Køge)
 sector: Water / Critical Infrastructure
 actor: Z-Pentest (pro-Russian, linked to the Russian state by FE)
 date: 2024-12-23
+datePrecision: month
+dateLabel: "December 2024 (day uncertain)"
 type: ics
 ---
 
@@ -28,11 +30,11 @@ Roughly six months after the attack, CFCS raised Denmark's threat level for dest
 
 ## References
 
-- [Forsvarets Efterretningstjeneste — Rusland er ansvarlig for destruktive og forstyrrende cyberangreb mod Danmark](https://www.fe-ddis.dk/da/nyheder/2025/rusland-er-ansvarlig-for-destruktive-og-forstyrrende-cyberangreb-mod-danmark/)
+- [Forsvarets Efterretningstjeneste — Russia responsible for destructive and disruptive cyberattacks against Denmark (translated description)](https://www.fe-ddis.dk/da/nyheder/2025/rusland-er-ansvarlig-for-destruktive-og-forstyrrende-cyberangreb-mod-danmark/) <!-- Original title: Rusland er ansvarlig for destruktive og forstyrrende cyberangreb mod Danmark -->
 - [FE — Russia is responsible for destructive and disruptive cyber attacks (PDF, EN)](https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-russia-responsible-for-cyber-attacks-.pdf)
-- [DR — Kort før juleaften angreb hackere et lille vandværk og sprængte rørene](https://www.dr.dk/nyheder/indland/kort-foer-juleaften-angreb-hackere-et-lille-vandvaerk-og-spraengte-roerene-det-staar-som-et)
-- [DR — FE tilskriver cyberangreb pro-russere med forbindelse til staten](https://www.dr.dk/nyheder/politik/fe-tilskriver-cyberangreb-pro-russere-med-forbindelse-til-staten)
-- [DR — Cyberangreb mod vandværk ved Køge udløser EU-sanktioner](https://www.dr.dk/nyheder/politik/cyberangreb-mod-vandvaerk-ved-koege-udloeser-eu-sanktioner-mod-42-aarig-russisk-kvinde-og)
-- [Ingeniøren — Vandværk ramt af cyberangreb: Borgere uden vand i flere timer](https://ing.dk/artikel/pro-russisk-cyberangreb-efterlod-borgere-uden-vand-i-flere-timer)
-- [TV 2 — Tre sprængte vandrør ændrede Danmarks syn på cyberangreb](https://nyheder.tv2.dk/2025-12-18-tre-spraengte-vandroer-aendrede-danmarks-syn-paa-cyberangreb-men-loesningen-er-stadig-et-aabent-spoergsmaal)
-- [Version2 — Åbne porte og manglende opdateringer: Danske vandværker mangler basal it-sikkerhed](https://www.version2.dk/artikel/aabne-porte-og-manglende-opdateringer-danske-vandvaerker-mangler-basal-it-sikkerhed)
+- [DR — Hackers attacked a waterworks and burst pipes shortly before Christmas Eve (translated description)](https://www.dr.dk/nyheder/indland/kort-foer-juleaften-angreb-hackere-et-lille-vandvaerk-og-spraengte-roerene-det-staar-som-et) <!-- Original title: Kort før juleaften angreb hackere et lille vandværk og sprængte rørene -->
+- [DR — FE attributes cyberattacks to pro-Russian actors linked to the state (translated description)](https://www.dr.dk/nyheder/politik/fe-tilskriver-cyberangreb-pro-russere-med-forbindelse-til-staten) <!-- Original title: FE tilskriver cyberangreb pro-russere med forbindelse til staten -->
+- [DR — Cyberattack on waterworks near Køge prompts EU sanctions (translated description)](https://www.dr.dk/nyheder/politik/cyberangreb-mod-vandvaerk-ved-koege-udloeser-eu-sanktioner-mod-42-aarig-russisk-kvinde-og) <!-- Original title: Cyberangreb mod vandværk ved Køge udløser EU-sanktioner -->
+- [Ingeniøren — Waterworks hit by cyberattack; residents without water for hours (translated description)](https://ing.dk/artikel/pro-russisk-cyberangreb-efterlod-borgere-uden-vand-i-flere-timer) <!-- Original title: Vandværk ramt af cyberangreb: Borgere uden vand i flere timer -->
+- [TV 2 — Three burst water pipes changed Denmark’s view of cyberattacks (translated description)](https://nyheder.tv2.dk/2025-12-18-tre-spraengte-vandroer-aendrede-danmarks-syn-paa-cyberangreb-men-loesningen-er-stadig-et-aabent-spoergsmaal) <!-- Original title: Tre sprængte vandrør ændrede Danmarks syn på cyberangreb -->
+- [Version2 — Open ports and missing updates: IT security at Danish waterworks (translated description)](https://www.version2.dk/artikel/aabne-porte-og-manglende-opdateringer-danske-vandvaerker-mangler-basal-it-sikkerhed) <!-- Original title: Åbne porte og manglende opdateringer: Danske vandværker mangler basal it-sikkerhed -->

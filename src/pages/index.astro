@@ -61,7 +61,7 @@ const allPosts = await getCollection('posts');
 const allEvents = await getCollection('events');
 const allIncidents = (await getCollection('incidents'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const recentCases = allIncidents.slice(0, 4);
+const recentCases = allIncidents.filter(entry => entry.data.datePrecision !== 'unknown').slice(0, 4);
 
 // A failed lookup must not render as "0 Projects" — omit the stat instead.
 const repoResult = await getOrgRepos();
@@ -377,7 +377,11 @@ const stats = [
               class="card group flex items-start gap-4 hover:border-accent/20 transition-colors duration-200"
             >
               <div class="flex-shrink-0 font-mono text-xs text-text-muted pt-0.5 w-24">
-                {entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                {entry.data.dateLabel ?? entry.data.date.toLocaleDateString('en-GB', {
+                  ...(entry.data.datePrecision === 'day' ? { day: 'numeric' as const } : {}),
+                  month: 'short',
+                  year: 'numeric',
+                })}
               </div>
               <div class="flex-1 min-w-0 flex flex-wrap items-center gap-2">
                 <span class:list={['tag text-[10px] py-0 flex-shrink-0', tc.style]}>{tc.label}</span>

@@ -25,7 +25,7 @@ On 27 November, TV 2 reported that Semler Gruppen said around 90,000 phone numbe
 
 ## References
 
-- [Gymnasiefællesskabet — Orientering om brud på persondatasikkerheden hos en sms-underleverandør](https://hr-databasen.dk/20261126-GatewayAPI-Orientering.htm)
-- [Styrelsen for Samfundssikkerhed — Sikkerhedsbrud hos teleudbyderen OnlineCity.io](https://samsik.dk/artikler/2026/11/styrelsen-for-samfundssikkerhed-er-opmaerksom-paa-sikkerhedsbrud-hos-teleudbyderen-onlinecity-io/)
-- [Det Danske Spejderkorps — Information om sikkerhedshændelse hos sms-leverandør](https://dds.dk/artikel/information-om-sikkerhedshaendelse-hos-det-danske-spejderkorps-sms-leverandoer)
-- [TV 2 — Teleudbyder bekræfter cyberangreb](https://nyheder.tv2.dk/samfund/2026-11-27-teleudbyder-bekraefter-cyberangreb-flere-er-ramt)
+- [Gymnasiefællesskabet — Notice of personal data breach at an SMS subcontractor (translated description)](https://hr-databasen.dk/20261126-GatewayAPI-Orientering.htm) <!-- Original title: Orientering om brud på persondatasikkerheden hos en sms-underleverandør -->
+- [Styrelsen for Samfundssikkerhed — Security breach at telecommunications provider OnlineCity.io (translated description)](https://samsik.dk/artikler/2026/11/styrelsen-for-samfundssikkerhed-er-opmaerksom-paa-sikkerhedsbrud-hos-teleudbyderen-onlinecity-io/) <!-- Original title: Sikkerhedsbrud hos teleudbyderen OnlineCity.io -->
+- [Det Danske Spejderkorps — Information on security incident at SMS provider (translated description)](https://dds.dk/artikel/information-om-sikkerhedshaendelse-hos-det-danske-spejderkorps-sms-leverandoer) <!-- Original title: Information om sikkerhedshændelse hos sms-leverandør -->
+- [TV 2 — Telecommunications provider confirms cyberattack (translated description)](https://nyheder.tv2.dk/samfund/2026-11-27-teleudbyder-bekraefter-cyberangreb-flere-er-ramt) <!-- Original title: Teleudbyder bekræfter cyberangreb -->

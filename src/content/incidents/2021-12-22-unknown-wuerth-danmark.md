@@ -18,7 +18,7 @@ A crippling cyberattack took down Würth Danmark's phone, email, and ordering sy
 
 ## References
 
-- [Version2 — Würth Danmark: vi var fuldstændig lammede](https://www.version2.dk/artikel/wurth-danmark-blev-ramt-cyberangreb-vi-var-fuldstaendig-lammede-1094023)
+- [Version2 — Würth Danmark: we were completely paralysed (translated description)](https://www.version2.dk/artikel/wurth-danmark-blev-ramt-cyberangreb-vi-var-fuldstaendig-lammede-1094023) <!-- Original title: Würth Danmark: vi var fuldstændig lammede -->
 - [ITWatch](https://itwatch.dk/ITNyt/Brancher/Sikkerhed/article13646116.ece)
-- [Jernindustri — Würth lagt ned af hackere](https://www.jernindustri.dk/article/view/830019/wurth_blev_lagt_ned_af_hackere_matte_indkalde_tyske_itspecialister_i_julen)
-- [Berlingske — Stor dansk virksomhed ramt af hackerangreb](https://www.berlingske.dk/virksomheder/stor-dansk-virksomhed-ramt-af-hackerangreb-jeg-havde-det-som-om-jeg)
+- [Jernindustri — Würth disrupted by hackers (translated description)](https://www.jernindustri.dk/article/view/830019/wurth_blev_lagt_ned_af_hackere_matte_indkalde_tyske_itspecialister_i_julen) <!-- Original title: Würth lagt ned af hackere -->
+- [Berlingske — Major Danish company hit by cyberattack (translated description)](https://www.berlingske.dk/virksomheder/stor-dansk-virksomhed-ramt-af-hackerangreb-jeg-havde-det-som-om-jeg) <!-- Original title: Stor dansk virksomhed ramt af hackerangreb -->
