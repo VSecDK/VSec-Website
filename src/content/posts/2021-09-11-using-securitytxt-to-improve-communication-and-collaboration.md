@@ -71,9 +71,7 @@ Disclaimer: The list is compiled from a scan on the 1st of April 2022, please fe
 ## What can we do as a community?
 
 Reach out to your local security department and inform them of the security.txt IETF draft and point them to https://securitytxt.org/
-You can use this Danish/English template:
-
-**English Version**
+You can use this English template:
 
 > To the IT security department at xxxx.
 >
@@ -83,17 +81,6 @@ You can use this Danish/English template:
 >
 > Yours sincerely,
 > The IT security community VSec in Denmark.
-
-**Danish Version**
-
-> Til IT-sikkerhedsafdelingen hos xxxx.
->
-> Jeg skriver på vegne af et non-profit IT-sikkerheds fællesskab i Danmark kaldet VSec, for at informere om en ny internetstandard. Standarden har til formål at skabe offentligt tilgængelige retningslinjer for struktureret kontakt til sikkerhedsafdelinger i forbindelse med fund af IT-sikkerhedsrelaterede sårbarheder hos virksomheder, organisationer og foreninger.
->
->Hvis du er interesseret i at vide mere, kan du læse følgende artikel: [https://vsec.dk/using-securitytxt-to-improve-communication-and-collaboration/](https://vsec.dk/using-securitytxt-to-improve-communication-and-collaboration/) og denne draft standard: [https://datatracker.ietf.org/doc/html/draft-foudil-securitytxt-12](https://datatracker.ietf.org/doc/html/draft-foudil-securitytxt-12) eller gå direkte til den gratis security.txt generator på [https://securitytxt.org/](https://securitytxt.org/) for at lave jeres security.txt fil med informationer og retningslinjer for ekstern kontakt til jeres sikkerhedsafdeling.
->
->Med venlig hilsen
->IT-sikkerheds fællesskabet VSec i Danmark.
 
 ## Security.txt for security researchers
 Security scanning service [shodan.io](https://shodan.io) decided in January 2021 to include [security.txt directly in their asset scanning results](https://twitter.com/shodanhq/status/1345152259760549888?lang=en ) and all danish scanned IP's with a associated security.txt can be found through this [query](https://beta.shodan.io/search?query=http.securitytxt%3Acontact+country%3A%22DK%22) (login requried).

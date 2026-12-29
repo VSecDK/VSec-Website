@@ -1,7 +1,7 @@
 ---
 name: Pelle Jensen
 handle: pellejensen
-bio: "Sikkerhedsanalytiker @ NetDesign"
+bio: "Security Analyst @ NetDesign"
 roles: ["Verified"]
 verified: true
 featured: false

@@ -8,4 +8,4 @@ lang: "en"
 link: "https://insightevents.dk/isc-cph/"
 ---
 
-Konference om industrial security og cybersikkerhed
+Conference on industrial security and cybersecurity.

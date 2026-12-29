@@ -1,7 +1,7 @@
 ---
 name: Niels Ulrich Matthiessen
 handle: nielsmatthiessen
-bio: "Sikkerhedsanalytiker @ NetDesign"
+bio: "Security Analyst @ NetDesign"
 roles: ["Verified"]
 verified: true
 featured: false

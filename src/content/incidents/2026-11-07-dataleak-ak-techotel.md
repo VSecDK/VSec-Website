@@ -12,6 +12,6 @@ AK Techotel, provider of the Picasso hotel booking system, reported a leak of Da
 
 ## References
 
-- [TV Syd — Schackenborg Slotskro advarer gæster: Flere hoteller ramt af datalæk](https://www.tvsyd.dk/syd-og-soenderjylland/schackenborg-slotskro-advarer-gaester-flere-hoteller-ramt-datalaek-f7503)
-- [TV 2 Nord — Nordjysk badehotel advarer kunder efter læk fra dataleverandør](https://www.tv2nord.dk/frederikshavn/nordjysk-badehotel-advarer-kunder-efter-dataleverandor-blev-hacket-9146c)
-- [TV 2 — Hoteller og turistattraktion ramt af datalæk – tager hændelse "meget alvorligt"](https://nyheder.tv2.dk/samfund/2026-11-08-hoteller-og-turistattraktion-ramt-af-datalaek-tager-haendelse-meget-alvorligt)
+- [TV Syd — Schackenborg Slotskro warns guests after hotel data leak (translated description)](https://www.tvsyd.dk/syd-og-soenderjylland/schackenborg-slotskro-advarer-gaester-flere-hoteller-ramt-datalaek-f7503) <!-- Original title: Schackenborg Slotskro advarer gæster: Flere hoteller ramt af datalæk -->
+- [TV 2 Nord — North Jutland hotel warns customers after supplier data leak (translated description)](https://www.tv2nord.dk/frederikshavn/nordjysk-badehotel-advarer-kunder-efter-dataleverandor-blev-hacket-9146c) <!-- Original title: Nordjysk badehotel advarer kunder efter læk fra dataleverandør -->
+- [TV 2 — Hotels and tourist attraction affected by data leak (translated description)](https://nyheder.tv2.dk/samfund/2026-11-08-hoteller-og-turistattraktion-ramt-af-datalaek-tager-haendelse-meget-alvorligt) <!-- Original title: Hoteller og turistattraktion ramt af datalæk – tager hændelse "meget alvorligt" -->

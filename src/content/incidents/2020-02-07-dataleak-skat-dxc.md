@@ -23,7 +23,7 @@ Not an attack, and included here for that reason: it is the largest Danish CPR e
 
 ## References
 
-- [TV 2 — 1,2 millioner cpr-numre lækket ved en fejl](https://nyheder.tv2.dk/samfund/2020-02-07-12-millioner-cpr-numre-laekket-ved-en-fejl)
-- [DR — 1,2 millioner danskere har fået cpr-numre lækket](https://www.dr.dk/nyheder/penge/12-millioner-danskere-har-faaet-cpr-numre-laekket)
-- [Version2 — DXC har lækket over 1,2 mio. borgeres cpr-numre i web-adresser](https://www.version2.dk/artikel/dxc-har-laekket-over-12-mio-borgeres-cpr-numre-i-web-adresser)
-- [Version2 — Data-læk fra TastSelv: DXC sendte 3300 CPR-numre til amerikansk leverandør](https://version2.dk/artikel/data-laek-tastselv-dxc-sendte-3300-cpr-numre-amerikansk-leverandoer-1090841)
+- [TV 2 — 1.2 million CPR numbers accidentally exposed (translated description)](https://nyheder.tv2.dk/samfund/2020-02-07-12-millioner-cpr-numre-laekket-ved-en-fejl) <!-- Original title: 1,2 millioner cpr-numre lækket ved en fejl -->
+- [DR — CPR numbers of 1.2 million Danes exposed (translated description)](https://www.dr.dk/nyheder/penge/12-millioner-danskere-har-faaet-cpr-numre-laekket) <!-- Original title: 1,2 millioner danskere har fået cpr-numre lækket -->
+- [Version2 — DXC exposed more than 1.2 million citizens’ CPR numbers in URLs (translated description)](https://www.version2.dk/artikel/dxc-har-laekket-over-12-mio-borgeres-cpr-numre-i-web-adresser) <!-- Original title: DXC har lækket over 1,2 mio. borgeres cpr-numre i web-adresser -->
+- [Version2 — TastSelv data leak: DXC sent 3,300 CPR numbers to a US provider (translated description)](https://version2.dk/artikel/data-laek-tastselv-dxc-sendte-3300-cpr-numre-amerikansk-leverandoer-1090841) <!-- Original title: Data-læk fra TastSelv: DXC sendte 3300 CPR-numre til amerikansk leverandør -->

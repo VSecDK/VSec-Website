@@ -1,7 +1,7 @@
 ---
 name: Martin Nygaard Christensen
 handle: Nygaard
-bio: "IT-sikkerhedskonsulent @ Region Syddanmark"
+bio: "IT Security Consultant @ Region Syddanmark"
 roles: ["Verified"]
 verified: true
 featured: false

@@ -3,6 +3,8 @@ company: Scanvogn
 sector: Manufacturing / Construction
 actor: LockBit 2.0 (unverified claim)
 date: 2022-03-13
+datePrecision: unknown
+dateLabel: "Incident date unverified"
 type: unknown
 ---
 

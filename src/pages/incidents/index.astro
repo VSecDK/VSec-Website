@@ -14,8 +14,8 @@ const cases = (await getCollection('incidents'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const grouped = cases.reduce<Record<number, Record<number, CollectionEntry<'incidents'>[]>>>((acc, entry) => {
-  const year  = entry.data.date.getFullYear();
-  const month = entry.data.date.getMonth() + 1;
+  const year  = entry.data.datePrecision === 'unknown' ? 0 : entry.data.date.getFullYear();
+  const month = year === 0 ? 0 : entry.data.date.getMonth() + 1;
   if (!acc[year]) acc[year] = {};
   if (!acc[year][month]) acc[year][month] = [];
   acc[year][month].push(entry);
@@ -71,7 +71,7 @@ const years = Object.keys(grouped).map(Number).sort((a, b) => b - a);
             <section data-search-section>
               <!-- Year heading -->
               <div class="flex items-center gap-4 mb-8">
-                <h2 class="font-mono font-bold text-3xl sm:text-5xl text-text-muted leading-none select-none">{year}</h2>
+                <h2 class="font-mono font-bold text-3xl sm:text-5xl text-text-muted leading-none select-none">{year || 'Unverified date'}</h2>
                 <div class="flex-1 h-px bg-border"></div>
                 <span class="font-mono text-xs text-text-muted">
                   {Object.values(grouped[year]).flat().length} incident{Object.values(grouped[year]).flat().length !== 1 ? 's' : ''}
@@ -84,7 +84,7 @@ const years = Object.keys(grouped).map(Number).sort((a, b) => b - a);
                     <!-- Month label -->
                     <p class="font-mono text-xs text-text-muted tracking-widest uppercase mb-3 flex items-center gap-3">
                       <span class="inline-block w-1 h-1 rounded-full bg-accent/40"></span>
-                      {monthNames[month]}
+                      {monthNames[month] || 'Date not established'}
                     </p>
 
                     <div class="flex flex-col gap-2">
@@ -95,6 +95,7 @@ const years = Object.keys(grouped).map(Number).sort((a, b) => b - a);
                           entry.data.sector ?? '',
                           entry.data.actor ?? '',
                           entry.data.type,
+                          entry.data.dateLabel ?? '',
                           String(year),
                         ].join(' ').toLowerCase();
                         const searchTags = [
@@ -110,7 +111,7 @@ const years = Object.keys(grouped).map(Number).sort((a, b) => b - a);
                           >
                             <!-- Date -->
                             <div class="flex-shrink-0 font-mono text-xs text-text-muted w-8 pt-0.5 text-right">
-                              {String(entry.data.date.getDate()).padStart(2, '0')}.
+                              {entry.data.datePrecision === 'day' ? `${String(entry.data.date.getDate()).padStart(2, '0')}.` : '—'}
                             </div>
 
                             <div class="flex-1 min-w-0">
@@ -123,6 +124,9 @@ const years = Object.keys(grouped).map(Number).sort((a, b) => b - a);
                                 </h3>
                               </div>
                               <div class="flex flex-wrap gap-x-4 gap-y-0.5">
+                                {entry.data.dateLabel && (
+                                  <span class="font-sans text-xs text-text-muted">{entry.data.dateLabel}</span>
+                                )}
                                 {entry.data.sector && (
                                   <span class="font-sans text-xs text-text-muted">{entry.data.sector}</span>
                                 )}

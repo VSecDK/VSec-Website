@@ -24,7 +24,8 @@ A clean example of supplier-mediated initial access and of a successful refuse-a
 
 ## References
 
-- [LandbrugsAvisen — Danish Agro-koncernen ramt af hackerangreb](https://landbrugsavisen.dk/danish-agro-koncernen-ramt-af-hackerangreb-159985)
-- [LandbrugsAvisen — Hackerangreb kostede Danish Agro tocifret millionbeløb](https://landbrugsavisen.dk/hackerangreb-kostede-danish-agro-tocifret-millionbel%C3%B8b)
-- [Maskinbladet — Danish Agro: Hackerangreb kan ramme igen](https://www.maskinbladet.dk/artikel/71338-danish-agro-hackerangreb-kan-ramme-igen)
+- [LandbrugsAvisen — Danish Agro group hit by cyberattack (translated description)](https://landbrugsavisen.dk/danish-agro-koncernen-ramt-af-hackerangreb-159985) <!-- Original title: Danish Agro-koncernen ramt af hackerangreb -->
+- [LandbrugsAvisen — Cyberattack cost Danish Agro tens of millions of kroner (translated description)](https://landbrugsavisen.dk/hackerangreb-kostede-danish-agro-tocifret-millionbel%C3%B8b) <!-- Original title: Hackerangreb kostede Danish Agro tocifret millionbeløb -->
+- [Maskinbladet — Danish Agro: cyberattack could happen again (translated description)](https://www.maskinbladet.dk/artikel/71338-danish-agro-hackerangreb-kan-ramme-igen) <!-- Original title: Danish Agro: Hackerangreb kan ramme igen -->
 - [FeedNavigator — Danish Agro 'almost back to normal' after April ransomware attack](https://www.feednavigator.com/Article/2020/07/01/Danish-Agro-almost-back-to-normal-after-April-ransomware-attack)
+- [waybackmachine](https://web.archive.org/web/20241202223418/https://www.feednavigator.com/Article/2020/07/01/Danish-Agro-almost-back-to-normal-after-April-ransomware-attack/)

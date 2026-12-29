@@ -62,6 +62,13 @@ unauthenticated 60 requests/hour limit.
 
 Incident `type` values currently in use: `ransomware`, `ddos`, `dataleak`, `hacking`, `supply-chain`, `ics`, `unknown`.
 
+Incident dates default to day precision. Set `datePrecision: month` when only the
+month is supported, or `datePrecision: unknown` when even the month is
+unverified. The required `date` still provides a sorting placeholder; it must
+not be treated as an established day in either case. Use `dateLabel` to explain
+an approximate date or identify a disclosure or claim-observation date. RSS
+retains these incidents but omits `pubDate` when day precision is unsupported.
+
 ---
 
 ## Getting started

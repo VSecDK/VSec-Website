@@ -12,13 +12,13 @@ On 14 January 2025 a threat actor calling itself the Belsen Group published, for
 
 The Version2 and Ingeniøren links previously cited for Danish organizations now display coverage of a separate FortiBleed campaign in June 2026; they do not substantiate which organizations appeared in the 2025 Belsen Group dump. The currently available sources below do not verify Maersk-specific inclusion, so this record does not assert that Maersk's systems were compromised in January 2025.
 
-The data was not stolen in 2025. Analysis, including by Kevin Beaumont, tied it to exploitation of **CVE-2022-40684** in 2022 — meaning organisations that patched at the time, considered the matter closed, and never rotated the credentials in those configs were exposed again more than two years later by a disclosure they had no control over.
+Fortinet assessed that the data came from earlier incidents, not a new 2025 compromise. It considered the configuration files highly likely to have come from exploitation of **CVE-2022-40684** in 2022, while finding similarities between the password files and data disclosed in connection with **CVE-2018-13379**. The precise provenance of every file is not independently established. The available references do not establish which Danish organisations, if any, were included.
 
 Included here as the collection's clearest example of an exposure whose blast radius is set by credential hygiene after patching, not by the patch itself.
 
 ## Timeline
 
-- 2022-10: CVE-2022-40684 exploited as a zero-day; device configurations harvested
+- Before 2025: The published data originated in earlier incidents, according to Fortinet
 - 2025-01-14: Belsen Group publishes configs and VPN credentials for 15,000+ FortiGate devices
 
 ## References

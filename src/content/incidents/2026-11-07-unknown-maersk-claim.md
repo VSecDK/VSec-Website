@@ -3,6 +3,7 @@ company: Maersk
 sector: Logistics
 actor: Unknown (WhiteArmor claim)
 date: 2026-11-07
+dateLabel: "7 November 2026 (claim observed)"
 type: unknown
 ---
 
