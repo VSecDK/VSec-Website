@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { DomUtils, parseDocument } from 'htmlparser2';
 
 const read = file => readFile(`dist/${file}`, 'utf8');
 
@@ -34,6 +35,8 @@ test('uncertain dates are labelled without publishing invented RSS dates', async
 test('translated references preserve their destination without showing Danish titles', async () => {
   const page = await read('incidents/2019-09-03-ransomware-demant/index.html');
   assert.ok(page.includes('Major Danish company shuts down IT systems (translated description)'));
-  assert.ok(page.includes('https://www.version2.dk/artikel/dansk-gigantselskab-lukker-alle-it-systemer-efter-kritisk-it-haendelse-1088853'));
+  const target = 'https://www.version2.dk/artikel/dansk-gigantselskab-lukker-alle-it-systemer-efter-kritisk-it-haendelse-1088853';
+  const links = DomUtils.getElementsByTagName('a', parseDocument(page).children);
+  assert.ok(links.some(link => link.attribs.href === target));
   assert.ok(!page.includes('Dansk gigantselskab lukker alle IT-systemer'));
 });
