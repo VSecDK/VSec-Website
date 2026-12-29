@@ -125,8 +125,14 @@ date: 2026-04-01
 location: "Copenhagen"
 type: meetup        # meetup | ctf | workshop | conference
 link: "https://..."
+linkLabel: "Details" # optional; defaults to "Register"
 ---
 ```
+
+Events remain upcoming through their listed calendar date in Europe/Copenhagen.
+The browser updates existing events automatically, including in an open tab;
+adding or editing event content still requires a new build. Without JavaScript,
+the displayed status reflects the last build.
 
 ### Adding a member
 

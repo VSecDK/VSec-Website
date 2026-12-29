@@ -2,21 +2,15 @@
 import Layout from '../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import SearchFilter from '../components/SearchFilter.astro';
+import { eventToday } from '../lib/event-display.mjs';
 
-// Event dates are authored as plain calendar dates, so zod parses them to
-// midnight UTC. Compare against a UTC "today" so both sides use the same
-// clock — mixing toISOString() with a local date flipped events across the
-// upcoming/past boundary depending on when the build ran. The client script
-// below then refines this against the visitor's own local date.
-const todayStr = new Date().toISOString().slice(0, 10);
+const todayStr = eventToday();
 
 const allEvents = (await getCollection('events'))
   .sort((a, b) => a.data.date.valueOf() - b.data.date.valueOf());
 
 const upcoming = allEvents.filter(e => e.data.date.toISOString().slice(0, 10) >= todayStr);
-const past     = allEvents
-  .filter(e => e.data.date.toISOString().slice(0, 10) < todayStr)
-  .reverse();
+const past = allEvents.filter(e => e.data.date.toISOString().slice(0, 10) < todayStr);
 
 const typeLabel: Record<string, string> = {
   meetup: 'Meetup',
@@ -29,7 +23,7 @@ const typeLabel: Record<string, string> = {
 
 <Layout title="Events" description="Upcoming and past VSec events">
 
-  <div class="max-w-6xl mx-auto px-6 py-16">
+  <div class="max-w-6xl mx-auto px-6 py-16" data-event-display="list">
     <div class="flex flex-col sm:flex-row items-start justify-between gap-4 sm:gap-8 mb-12">
       <div>
         <p class="section-label">// Calendar</p>
@@ -38,7 +32,7 @@ const typeLabel: Record<string, string> = {
       </div>
       <div class="flex gap-6 flex-shrink-0 sm:text-right">
         <div>
-          <p id="upcoming-count" class="font-mono font-bold text-3xl text-accent">{upcoming.length}</p>
+          <p data-upcoming-count class="font-mono font-bold text-3xl text-accent">{upcoming.length}</p>
           <p class="font-mono text-xs text-text-muted">upcoming</p>
         </div>
         <div>
@@ -50,30 +44,33 @@ const typeLabel: Record<string, string> = {
 
     <SearchFilter listId="events-list" placeholder="Search events…" />
 
+    <p data-events-empty hidden={upcoming.length > 0} class="font-sans text-sm text-text-secondary mb-8" role="status">No upcoming events at the moment.</p>
+    <noscript><p class="font-sans text-sm text-text-secondary mb-8">Event availability reflects the last site build. Enable JavaScript for current dates.</p></noscript>
     <div id="events-list">
-      {upcoming.length > 0 && (
-        <section id="upcoming-events" class="mb-16" data-search-section>
+        <section class="mb-16" data-search-section data-event-section hidden={upcoming.length === 0}>
           <h2 class="font-mono text-xs text-text-muted tracking-widest uppercase mb-6 flex items-center gap-3">
             <span class="inline-block w-1.5 h-1.5 rounded-full bg-accent"></span>
             Upcoming
           </h2>
           <div class="flex flex-col gap-4">
-            {upcoming.map(event => (
+            {allEvents.map(event => (
               <div
                 class="card flex flex-col md:flex-row md:items-center gap-6"
                 data-event-date={event.data.date.toISOString().slice(0, 10)}
+                data-event-variant="upcoming"
+                hidden={event.data.date.toISOString().slice(0, 10) < todayStr}
                 data-search-text={`${event.data.title} ${event.data.description} ${event.data.location} ${event.data.type}`.toLowerCase()}
                 data-search-tags={event.data.type}
               >
                 <div class="flex-shrink-0 w-16 text-center font-mono">
                   <p class="text-3xl font-bold text-accent leading-none">
-                    {event.data.date.toLocaleDateString('en-GB', { day: '2-digit' })}
+                    {event.data.date.toLocaleDateString('en-GB', { day: '2-digit', timeZone: 'UTC' })}
                   </p>
                   <p class="text-xs text-text-muted uppercase tracking-widest mt-1">
-                    {event.data.date.toLocaleDateString('en-GB', { month: 'short' })}
+                    {event.data.date.toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' })}
                   </p>
                   <p class="text-xs text-text-muted">
-                    {event.data.date.getFullYear()}
+                    {event.data.date.getUTCFullYear()}
                   </p>
                 </div>
                 <div class="flex-1 min-w-0">
@@ -91,30 +88,31 @@ const typeLabel: Record<string, string> = {
                 </div>
                 {event.data.link && (
                   <a href={event.data.link} target="_blank" rel="noopener noreferrer" class="btn-primary text-sm flex-shrink-0">
-                    Register
+                    {event.data.linkLabel}
                   </a>
                 )}
               </div>
             ))}
           </div>
         </section>
-      )}
 
-      {past.length > 0 && (
-        <section data-search-section>
+        <section data-search-section data-event-section hidden={past.length === 0}>
           <h2 class="font-mono text-xs text-text-muted tracking-widest uppercase mb-6 flex items-center gap-3">
             <span class="inline-block w-1.5 h-1.5 rounded-full bg-text-muted"></span>
             Past
           </h2>
-          <div class="flex flex-col gap-3 opacity-60">
-            {past.map(event => (
+          <div class="flex flex-col gap-3">
+            {[...allEvents].reverse().map(event => (
               <div
                 class="card flex flex-col md:flex-row md:items-center gap-4"
+                data-event-date={event.data.date.toISOString().slice(0, 10)}
+                data-event-variant="past"
+                hidden={event.data.date.toISOString().slice(0, 10) >= todayStr}
                 data-search-text={`${event.data.title} ${event.data.description} ${event.data.location} ${event.data.type}`.toLowerCase()}
                 data-search-tags={event.data.type}
               >
                 <div class="flex-shrink-0 font-mono text-sm text-text-muted">
-                  {event.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                  {event.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}
                 </div>
                 <span class="tag">{typeLabel[event.data.type]}</span>
                 <p class="font-mono text-sm text-text-secondary" lang={event.data.lang}>{event.data.title}</p>
@@ -123,46 +121,13 @@ const typeLabel: Record<string, string> = {
             ))}
           </div>
         </section>
-      )}
     </div>
   </div>
 
 </Layout>
 
 <script>
-  const upcomingSection = document.getElementById('upcoming-events');
-  const upcomingCount = document.getElementById('upcoming-count');
-
-  if (upcomingSection) {
-    const updateUpcomingEvents = () => {
-      const now = new Date();
-      const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
-        .map(value => String(value).padStart(2, '0'))
-        .join('-');
-      const events = upcomingSection.querySelectorAll<HTMLElement>('[data-event-date]');
-      let visibleCount = 0;
-
-      events.forEach(event => {
-        const isUpcoming = (event.dataset.eventDate || '') >= today;
-        event.hidden = !isUpcoming;
-        if (isUpcoming) visibleCount++;
-      });
-
-      upcomingSection.hidden = visibleCount === 0;
-      if (upcomingCount) upcomingCount.textContent = String(visibleCount);
-    };
-
-    updateUpcomingEvents();
-
-    const scheduleNextUpdate = () => {
-      const nextMidnight = new Date();
-      nextMidnight.setHours(24, 0, 0, 0);
-      window.setTimeout(() => {
-        updateUpcomingEvents();
-        scheduleNextUpdate();
-      }, nextMidnight.getTime() - Date.now());
-    };
-
-    scheduleNextUpdate();
-  }
+  import { startEventDisplay } from '../lib/event-display.mjs';
+  const events = document.querySelector<HTMLElement>('[data-event-display="list"]');
+  if (events) startEventDisplay(events);
 </script>

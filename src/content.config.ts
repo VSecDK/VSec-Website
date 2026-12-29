@@ -68,6 +68,7 @@ const events = defineCollection({
     location: z.string(),
     type: z.enum(['meetup', 'ctf', 'workshop', 'conference']),
     link: webUrl.optional(),
+    linkLabel: z.enum(['Register', 'Details']).default('Register'),
     lang: z.literal('en').default('en'),
   }),
 });
