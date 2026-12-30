@@ -73,7 +73,10 @@ retains these incidents but omits `pubDate` when day precision is unsupported.
 
 ## Getting started
 
-**Prerequisites:** Node.js 18+
+**Prerequisites:** Node.js 22.23.4 or later in the 22.x series, or 23.5.0 or
+newer. The root `.node-version` pins 22.23.4 for compatible version managers
+and Cloudflare Pages builds. The locked Windows 32-bit Sharp binary does not
+support these Node versions; use a 64-bit Node installation on Windows.
 
 ```bash
 # Install dependencies
@@ -185,7 +188,12 @@ Dark and light themes are supported via `data-theme` on `<html>`, toggled by the
 
 ## Deployment
 
-The site deploys automatically to **Cloudflare Pages** on every push to `main`. No manual steps required.
+The site deploys automatically to **Cloudflare Pages** on every push to `main`.
+Pages reads the root `.node-version` for its build runtime. In the Pages
+dashboard, check **Settings > Variables and Secrets** for a `NODE_VERSION`
+override in both production and preview environments; remove it or set it to
+22.23.4 (or another version supported by `engines.node`). See the
+[Pages build image documentation](https://developers.cloudflare.com/pages/configuration/build-image/#override-default-versions).
 
 To deploy manually:
 
