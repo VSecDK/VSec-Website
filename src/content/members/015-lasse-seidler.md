@@ -1,7 +1,7 @@
 ---
 name: Lasse Seidler
 handle: ltseidler
-bio: "IT-Sikkerhedskonsulent @ Sydbank"
+bio: "IT Security Consultant @ Sydbank"
 roles: ["Verified"]
 verified: true
 featured: false

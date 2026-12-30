@@ -21,6 +21,10 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+[data-event-date][hidden], [data-event-section][hidden], [data-events-empty][hidden] {
+  display: none !important;
+}
+
 /* ─── Theme tokens ───────────────────────────────────────────────────────── */
 /*
  * Two accent tokens, deliberately:

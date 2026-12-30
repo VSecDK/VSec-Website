@@ -5,18 +5,17 @@ import MemberCard from '../components/MemberCard.astro';
 import { getIncidentTypeConfig } from '../lib/incident-types';
 import { JOB_CATEGORY_CONFIG, effectiveClosingDate, isoDay } from '../lib/job-types';
 import { getOrgRepos } from '../lib/github';
+import { eventToday } from '../lib/event-display.mjs';
 
 
 const posts = (await getCollection('posts'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
 
-// UTC on both sides — see the note in events.astro.
-const todayStr = new Date().toISOString().slice(0, 10);
+const todayStr = eventToday();
 const events = (await getCollection('events'))
-  .filter(e => e.data.date.toISOString().slice(0, 10) >= todayStr)
-  .sort((a, b) => a.data.date.valueOf() - b.data.date.valueOf())
-  .slice(0, 2);
+  .sort((a, b) => a.data.date.valueOf() - b.data.date.valueOf());
+let initialUpcoming = 0;
 
 // Open listings only — an expired advert on the front page is worse than none.
 // Same UTC comparison as above; /jobs refines it against the visitor's clock.
@@ -72,7 +71,7 @@ const allPosts = await getCollection('posts');
 const allEvents = await getCollection('events');
 const allIncidents = (await getCollection('incidents'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const recentCases = allIncidents.slice(0, 4);
+const recentCases = allIncidents.filter(entry => entry.data.datePrecision !== 'unknown').slice(0, 4);
 
 // A failed lookup must not render as "0 Projects" — omit the stat instead.
 const repoResult = await getOrgRepos();
@@ -319,15 +318,18 @@ const stats = [
         </a>
       </div>
 
-      <div class="flex flex-col gap-4">
-        {events.map(event => (
-          <div class="card flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+      <div class="flex flex-col gap-4" data-event-display="home">
+        {events.map(event => {
+          const date = event.data.date.toISOString().slice(0, 10);
+          const visible = date >= todayStr && initialUpcoming++ < 2;
+          return (
+          <div class="card flex flex-col md:flex-row md:items-center gap-4 md:gap-8" data-event-date={date} hidden={!visible}>
             <div class="flex-shrink-0 font-mono text-center md:text-left">
               <p class="text-2xl font-bold text-accent">
-                {event.data.date.toLocaleDateString('en-GB', { day: '2-digit' })}
+                {event.data.date.toLocaleDateString('en-GB', { day: '2-digit', timeZone: 'UTC' })}
               </p>
               <p class="text-xs text-text-muted uppercase tracking-widest">
-                {event.data.date.toLocaleDateString('en-GB', { month: 'short' })}
+                {event.data.date.toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' })}
               </p>
             </div>
             <div class="flex-1 min-w-0">
@@ -345,14 +347,22 @@ const stats = [
                 rel="noopener noreferrer"
                 class="btn-ghost text-xs flex-shrink-0"
               >
-                Register
+                {event.data.linkLabel}
               </a>
             )}
           </div>
-        ))}
+        )})}
+        <p data-events-empty hidden={events.some(event => event.data.date.toISOString().slice(0, 10) >= todayStr)} class="font-sans text-sm text-text-secondary" role="status">No upcoming events at the moment.</p>
+        <noscript><p class="font-sans text-sm text-text-secondary">Event availability reflects the last site build. Enable JavaScript for current dates.</p></noscript>
       </div>
     </div>
   </section>
+
+  <script>
+    import { startEventDisplay } from '../lib/event-display.mjs';
+    const events = document.querySelector<HTMLElement>('[data-event-display="home"]');
+    if (events) startEventDisplay(events);
+  </script>
 
   <!-- Open jobs -->
   {openJobs.length > 0 && (
@@ -415,7 +425,11 @@ const stats = [
               class="card group flex items-start gap-4 hover:border-accent/20 transition-colors duration-200"
             >
               <div class="flex-shrink-0 font-mono text-xs text-text-muted pt-0.5 w-24">
-                {entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                {entry.data.dateLabel ?? entry.data.date.toLocaleDateString('en-GB', {
+                  ...(entry.data.datePrecision === 'day' ? { day: 'numeric' as const } : {}),
+                  month: 'short',
+                  year: 'numeric',
+                })}
               </div>
               <div class="flex-1 min-w-0 flex flex-wrap items-center gap-2">
                 <span class:list={['tag text-[10px] py-0 flex-shrink-0', tc.style]}>{tc.label}</span>

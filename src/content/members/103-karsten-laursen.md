@@ -1,7 +1,7 @@
 ---
 name: Karsten Laursen
 handle: karstenlaursen
-bio: "Konsulent infrastruktur og IT-sikkerhed @ Kaastrup|Andersen A/S"
+bio: "Infrastructure and IT Security Consultant @ Kaastrup|Andersen A/S"
 roles: ["Verified"]
 verified: true
 featured: false

@@ -8,7 +8,7 @@ type: supply-chain
 
 ## Description
 
-The Kaseya VSA attack affected Danish MSPs and their customers via a zero-day vulnerability in Kaseya VSA. REvil exploited the vulnerability to distribute ransomware to thousands of organisations globally, including Danish ones.
+REvil exploited a zero-day vulnerability in Kaseya VSA to distribute ransomware to managed service providers and their customers internationally. The available sources identify Danish domains in a REvil configuration file, but that list alone does not confirm that those organisations were compromised in the Kaseya attack.
 
 **Danish domains identified in the REvil configuration file:**
 i-trust.dk, danskretursystem.dk, systemate.dk, koko-nora.dk, hmsdanmark.dk, advokathuset.dk, kirkepartner.dk, expandet.dk, polymedia.dk, erstatningsadvokaterne.dk, hushavefritid.dk, team-montage.dk, oemands.dk, piajeppesen.dk

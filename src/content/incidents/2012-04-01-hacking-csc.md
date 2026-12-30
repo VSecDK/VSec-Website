@@ -3,6 +3,8 @@ company: CSC Danmark (Rigspolitiet)
 sector: Public Sector / IT Outsourcing
 actor: Gottfrid Svartholm Warg + Danish co-defendant
 date: 2012-04-01
+datePrecision: month
+dateLabel: "April 2012 (approximate)"
 type: hacking
 ---
 
@@ -28,11 +30,11 @@ Both defendants were convicted on 30 October 2014. Warg received three and a hal
 
 ## References
 
-- [Retsudvalget — Hackerangreb mod CSC under optrævling (Folketinget, bilag)](https://www.ft.dk/samling/20121/almdel/reu/bilag/313/1257314.pdf)
-- [DR — Politiets kørekortregister er blevet hacket](https://www.dr.dk/nyheder/indland/politiets-koerekortregister-er-blevet-hacket)
-- [Version2 — Rigspolitiet: Kørekort-register hos CSC er blevet hacket](https://www.version2.dk/artikel/rigspolitiet-koerekort-register-hos-csc-er-blevet-hacket)
-- [Ingeniøren — Krav om indgreb efter hacking af CSC](https://ing.dk/artikel/krav-indgreb-efter-hacking-csc-159621)
-- [TV 2 — CSC-hacking stoppede, da super-hacker blev anholdt](https://nyheder.tv2.dk/krimi/2014-01-08-csc-hacking-stoppede-da-super-hacker-blev-anholdt)
-- [TV 2 — Svensker og dansker kendt skyldige i Danmarks største hacker-sag](https://nyheder.tv2.dk/krimi/2014-10-30-svensker-og-dansker-kendt-skyldige-i-danmarks-stoerste-hacker-sag)
-- [DR — Begge tiltalte i CSC-hackersag kendt skyldige](https://www.dr.dk/nyheder/viden/tech/begge-tiltalte-i-csc-hackersag-kendt-skyldige)
-- [Version2 — Dokumentation: Her er domsafsigelsen i hackersagen](https://www.version2.dk/artikel/dokumentation-her-er-domsafsigelsen-i-hackersagen)
+- [Retsudvalget — Investigation into the attack on CSC (parliamentary document) (translated description)](https://www.ft.dk/samling/20121/almdel/reu/bilag/313/1257314.pdf) <!-- Original title: Hackerangreb mod CSC under optrævling (Folketinget, bilag) -->
+- [DR — Police driving-licence register hacked (translated description)](https://www.dr.dk/nyheder/indland/politiets-koerekortregister-er-blevet-hacket) <!-- Original title: Politiets kørekortregister er blevet hacket -->
+- [Version2 — National police: CSC driving-licence register hacked (translated description)](https://www.version2.dk/artikel/rigspolitiet-koerekort-register-hos-csc-er-blevet-hacket) <!-- Original title: Rigspolitiet: Kørekort-register hos CSC er blevet hacket -->
+- [Ingeniøren — Calls for intervention after CSC hack (translated description)](https://ing.dk/artikel/krav-indgreb-efter-hacking-csc-159621) <!-- Original title: Krav om indgreb efter hacking af CSC -->
+- [TV 2 — CSC hacking stopped after suspect was arrested (translated description)](https://nyheder.tv2.dk/krimi/2014-01-08-csc-hacking-stoppede-da-super-hacker-blev-anholdt) <!-- Original title: CSC-hacking stoppede, da super-hacker blev anholdt -->
+- [TV 2 — Swedish and Danish defendants convicted in hacking case (translated description)](https://nyheder.tv2.dk/krimi/2014-10-30-svensker-og-dansker-kendt-skyldige-i-danmarks-stoerste-hacker-sag) <!-- Original title: Svensker og dansker kendt skyldige i Danmarks største hacker-sag -->
+- [DR — Both defendants found guilty in CSC case (translated description)](https://www.dr.dk/nyheder/viden/tech/begge-tiltalte-i-csc-hackersag-kendt-skyldige) <!-- Original title: Begge tiltalte i CSC-hackersag kendt skyldige -->
+- [Version2 — Documentation: judgment in the hacking case (translated description)](https://www.version2.dk/artikel/dokumentation-her-er-domsafsigelsen-i-hackersagen) <!-- Original title: Dokumentation: Her er domsafsigelsen i hackersagen -->

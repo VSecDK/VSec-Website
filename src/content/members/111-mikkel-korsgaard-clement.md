@@ -1,7 +1,7 @@
 ---
 name: Mikkel Korsgaard Clement
 handle: Quantum
-bio: "IT-sikkerhedschef @ JP/Politikkens Hus"
+bio: "Head of IT Security @ JP/Politikkens Hus"
 roles: ["Verified"]
 verified: true
 featured: false

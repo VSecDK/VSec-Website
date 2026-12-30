@@ -25,10 +25,10 @@ One of the largest exposures of Danish CPR numbers by a private company, and a t
 
 ## References
 
-- [TV 2 — EDC er blevet hacket: knap 100.000 cpr-numre er kompromitteret](https://nyheder.tv2.dk/krimi/2023-11-10-edc-er-blevet-hacket-knap-100000-cpr-numre-er-kompromitteret)
-- [DR — Ejendomsmæglerkæden EDC hacket: Cpr-numre er blevet stjålet](https://www.dr.dk/nyheder/seneste/ejendomsmaeglerkaeden-edc-hacket-cpr-numre-er-blevet-stjaalet)
-- [TV 2 — Hackere truer med at dele oplysninger efter EDC-angreb](https://nyheder.tv2.dk/samfund/2023-11-19-hackere-truer-med-at-dele-oplysninger-efter-edc-angreb)
-- [DR — Russiske hackere har frigivet tusindvis af danske EDC-kunders personlige oplysninger](https://www.dr.dk/nyheder/viden/teknologi/russiske-hackere-har-frigivet-tusindvis-af-danske-edc-kunders-personlige)
-- [DR — 100.000 CPR-numre lækket på det mørke net](https://www.dr.dk/nyheder/viden/teknologi/100000-cpr-numre-laekket-paa-det-moerke-net-noget-af-det-mest-alvorlige-jeg)
-- [Version2 — Inficeret e-mail var hackernes adgang under ransomwareangrebet mod EDC](https://www.version2.dk/artikel/inficeret-e-mail-var-hackernes-adgang-under-ransomwareangrebet-mod-edc)
-- [Version2 — Efter stort datalæk: EDC manglede helt central it-sikkerhed](https://www.version2.dk/artikel/efter-stort-datalaek-edc-manglede-helt-central-it-sikkerhed)
+- [TV 2 — EDC hacked: nearly 100,000 CPR numbers compromised (translated description)](https://nyheder.tv2.dk/krimi/2023-11-10-edc-er-blevet-hacket-knap-100000-cpr-numre-er-kompromitteret) <!-- Original title: EDC er blevet hacket: knap 100.000 cpr-numre er kompromitteret -->
+- [DR — Estate agent EDC hacked; CPR numbers stolen (translated description)](https://www.dr.dk/nyheder/seneste/ejendomsmaeglerkaeden-edc-hacket-cpr-numre-er-blevet-stjaalet) <!-- Original title: Ejendomsmæglerkæden EDC hacket: Cpr-numre er blevet stjålet -->
+- [TV 2 — Hackers threaten to share information after EDC attack (translated description)](https://nyheder.tv2.dk/samfund/2023-11-19-hackere-truer-med-at-dele-oplysninger-efter-edc-angreb) <!-- Original title: Hackere truer med at dele oplysninger efter EDC-angreb -->
+- [DR — Hackers publish EDC customers’ personal information (translated description)](https://www.dr.dk/nyheder/viden/teknologi/russiske-hackere-har-frigivet-tusindvis-af-danske-edc-kunders-personlige) <!-- Original title: Russiske hackere har frigivet tusindvis af danske EDC-kunders personlige oplysninger -->
+- [DR — 100,000 CPR numbers leaked on the dark web (translated description)](https://www.dr.dk/nyheder/viden/teknologi/100000-cpr-numre-laekket-paa-det-moerke-net-noget-af-det-mest-alvorlige-jeg) <!-- Original title: 100.000 CPR-numre lækket på det mørke net -->
+- [Version2 — Infected email provided access in the EDC ransomware attack (translated description)](https://www.version2.dk/artikel/inficeret-e-mail-var-hackernes-adgang-under-ransomwareangrebet-mod-edc) <!-- Original title: Inficeret e-mail var hackernes adgang under ransomwareangrebet mod EDC -->
+- [Version2 — Report on IT security at EDC after data leak (translated description)](https://www.version2.dk/artikel/efter-stort-datalaek-edc-manglede-helt-central-it-sikkerhed) <!-- Original title: Efter stort datalæk: EDC manglede helt central it-sikkerhed -->

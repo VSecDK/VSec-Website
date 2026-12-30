@@ -12,7 +12,7 @@ Denmark's largest news agency was hit by ransomware on the morning of 24 Novembe
 
 Management described it as a professional attack and refused to pay the ransom. The agency kept publishing by improvising: six live editorial blogs, plus limited distribution by email, served as an emergency wire until systems were restored.
 
-Notable as the only Danish incident of the period with a direct press-freedom dimension — Ritzau supplies news to most Danish media, so the outage propagated across the national news ecosystem.
+The outage had a direct impact on news distribution: Ritzau supplies news to many Danish media outlets.
 
 ## Timeline
 
@@ -22,9 +22,9 @@ Notable as the only Danish incident of the period with a direct press-freedom di
 
 ## References
 
-- [TV 2 — Nyhedsbureauet Ritzau er blevet ramt af hackerangreb](https://nyheder.tv2.dk/samfund/2020-11-24-nyhedsbureauet-ritzau-er-blevet-ramt-af-hackerangreb)
-- [DR — Ritzau udsat for hackerangreb](https://www.dr.dk/nyheder/seneste/ritzau-udsat-hackerangreb)
-- [Version2 — Danmarks største nyhedsbureau lagt ned af hackerangreb](https://version2.dk/artikel/danmarks-stoerste-nyhedsbureau-lagt-ned-hackerangreb-1091672)
-- [Version2 — Ritzau er stadig lammet efter it-angreb: Hackere kræver løsepenge](https://www.version2.dk/artikel/ritzau-stadig-lammet-efter-it-angreb-hackere-kraever-loesepenge-1091677)
-- [Journalisten — Ritzau ramt af hackerangreb](https://journalisten.dk/ritzau-ramt-af-hackerangreb/)
+- [TV 2 — Ritzau news agency hit by cyberattack (translated description)](https://nyheder.tv2.dk/samfund/2020-11-24-nyhedsbureauet-ritzau-er-blevet-ramt-af-hackerangreb) <!-- Original title: Nyhedsbureauet Ritzau er blevet ramt af hackerangreb -->
+- [DR — Ritzau hit by cyberattack (translated description)](https://www.dr.dk/nyheder/seneste/ritzau-udsat-hackerangreb) <!-- Original title: Ritzau udsat for hackerangreb -->
+- [Version2 — Cyberattack disrupts Danish news agency (translated description)](https://version2.dk/artikel/danmarks-stoerste-nyhedsbureau-lagt-ned-hackerangreb-1091672) <!-- Original title: Danmarks største nyhedsbureau lagt ned af hackerangreb -->
+- [Version2 — Ritzau still disrupted after attack; hackers demand ransom (translated description)](https://www.version2.dk/artikel/ritzau-stadig-lammet-efter-it-angreb-hackere-kraever-loesepenge-1091677) <!-- Original title: Ritzau er stadig lammet efter it-angreb: Hackere kræver løsepenge -->
+- [Journalisten — Ritzau hit by cyberattack (translated description)](https://journalisten.dk/ritzau-ramt-af-hackerangreb/) <!-- Original title: Ritzau ramt af hackerangreb -->
 - [Infosecurity Magazine — Denmark News Agency Refuses to Pay Hacker's Ransom](https://www.infosecurity-magazine.com/news/denmark-news-agency-refuses-to-pay/)

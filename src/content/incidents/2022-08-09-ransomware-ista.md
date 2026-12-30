@@ -3,6 +3,7 @@ company: Ista Danmark A/S
 sector: Energy
 actor: Daixin Team
 date: 2022-08-09
+dateLabel: "9 August 2022 (reported)"
 type: ransomware
 ---
 
@@ -21,8 +22,8 @@ All IT systems at Ista Danmark A/S were immediately shut down. Systems were offl
 ## References
 
 - [Twitter — Ista official statement](https://twitter.com/ista_aktuell/status/1552947674575511553)
-- [Computerworld — Dansk energiselskab ramt af kæmpe hackerangreb](https://www.computerworld.dk/art/261775/dansk-energiselskab-ramt-af-kaempe-hackerangreb-alle-it-systemer-lukket-ned-omgaaende)
-- [Berlingske — Dansk energiselskab lammet af cyberangreb på tredje uge](https://www.berlingske.dk/virksomheder/dansk-energiselskab-lammet-af-cyberangreb-paa-tredje-uge)
-- [Version2 — Dansk energiselskab ramt af stort cyberangreb](https://www.version2.dk/artikel/dansk-energiselskab-ramt-af-stort-cyberangreb-systemer-offline-siden-25-juli)
+- [Computerworld — Danish energy company hit by major cyberattack (translated description)](https://www.computerworld.dk/art/261775/dansk-energiselskab-ramt-af-kaempe-hackerangreb-alle-it-systemer-lukket-ned-omgaaende) <!-- Original title: Dansk energiselskab ramt af kæmpe hackerangreb -->
+- [Berlingske — Danish energy company disrupted for a third week (translated description)](https://www.berlingske.dk/virksomheder/dansk-energiselskab-lammet-af-cyberangreb-paa-tredje-uge) <!-- Original title: Dansk energiselskab lammet af cyberangreb på tredje uge -->
+- [Version2 — Danish energy company hit by major cyberattack (translated description)](https://www.version2.dk/artikel/dansk-energiselskab-ramt-af-stort-cyberangreb-systemer-offline-siden-25-juli) <!-- Original title: Dansk energiselskab ramt af stort cyberangreb -->
 - [DataBreaches.net — Ista International ransomware attack, Daixin Team claims](https://www.databreaches.net/scoop-ista-international-takes-systems-offline-in-wake-of-ransomware-attack-daixin-team-claims-thousands-of-servers-encrypted/)
-- [Version2 — Ista: hackere offentliggør stjålne virksomhedsdata](https://www.version2.dk/artikel/ista-hackere-offentliggoer-stjaalne-virksomhedsdata)
+- [Version2 — Ista: hackers publish stolen company data (translated description)](https://www.version2.dk/artikel/ista-hackere-offentliggoer-stjaalne-virksomhedsdata) <!-- Original title: Ista: hackere offentliggør stjålne virksomhedsdata -->

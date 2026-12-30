@@ -126,14 +126,14 @@ const uid = `sf-${listId}`;
         // A listing retired client-side stays hidden whatever the filters say.
         const available = !item.hasAttribute('data-unavailable');
         const text = (item.getAttribute('data-search-text') || '').toLowerCase();
-        const show = available && (!query || text.includes(query)) && matchesChips(item);
+        const show = available && !item.hidden && (!query || text.includes(query)) && matchesChips(item);
         item.style.display = show ? '' : 'none';
         if (show) visibleCount++;
       });
 
       list!.querySelectorAll<HTMLElement>('[data-search-section]').forEach(section => {
         const hasVisible = Array.from(section.querySelectorAll<HTMLElement>('[data-search-text]'))
-          .some(el => el.style.display !== 'none');
+          .some(el => !el.hidden && el.style.display !== 'none');
         section.style.display = hasVisible ? '' : 'none';
       });
 
@@ -143,6 +143,8 @@ const uid = `sf-${listId}`;
     }
 
     input.addEventListener('input', applyFilter);
+    list.addEventListener('events-updated', applyFilter);
+    applyFilter();
 
     chips.forEach(chip => {
       chip.addEventListener('click', () => {

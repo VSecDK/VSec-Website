@@ -70,6 +70,13 @@ pull request removing the file 30 days later.
 
 Incident `type` values currently in use: `ransomware`, `ddos`, `dataleak`, `hacking`, `supply-chain`, `ics`, `unknown`.
 
+Incident dates default to day precision. Set `datePrecision: month` when only the
+month is supported, or `datePrecision: unknown` when even the month is
+unverified. The required `date` still provides a sorting placeholder; it must
+not be treated as an established day in either case. Use `dateLabel` to explain
+an approximate date or identify a disclosure or claim-observation date. RSS
+retains these incidents but omits `pubDate` when day precision is unsupported.
+
 ---
 
 ## Getting started
@@ -126,8 +133,14 @@ date: 2026-04-01
 location: "Copenhagen"
 type: meetup        # meetup | ctf | workshop | conference
 link: "https://..."
+linkLabel: "Details" # optional; defaults to "Register"
 ---
 ```
+
+Events remain upcoming through their listed calendar date in Europe/Copenhagen.
+The browser updates existing events automatically, including in an open tab;
+adding or editing event content still requires a new build. Without JavaScript,
+the displayed status reflects the last build.
 
 ### Adding a job listing
 
